@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T22:26:00.524Z",
+  "fetchedAt": "2026-12-22T05:54:42.309Z",
   "currentEventId": 16,
   "currentEventName": "Gameweek 16",
   "nextEventId": 17,
@@ -25,8 +25,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 28115,
-      "transfersOutEvent": 21524,
+      "transfersInEvent": 31129,
+      "transfersOutEvent": 24465,
       "eventPoints": 2
     },
     {
@@ -48,8 +48,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 47,
-      "transfersOutEvent": 194,
+      "transfersInEvent": 52,
+      "transfersOutEvent": 214,
       "eventPoints": 0
     },
     {
@@ -71,8 +71,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 26,
-      "transfersOutEvent": 13,
+      "transfersInEvent": 28,
+      "transfersOutEvent": 17,
       "eventPoints": 0
     },
     {
@@ -94,8 +94,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 53067,
-      "transfersOutEvent": 17349,
+      "transfersInEvent": 60400,
+      "transfersOutEvent": 19555,
       "eventPoints": 3
     },
     {
@@ -117,8 +117,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 5064,
-      "transfersOutEvent": 8031,
+      "transfersInEvent": 5482,
+      "transfersOutEvent": 8993,
       "eventPoints": 1
     },
     {
@@ -140,8 +140,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 9626,
-      "transfersOutEvent": 7024,
+      "transfersInEvent": 10341,
+      "transfersOutEvent": 7928,
       "eventPoints": 0
     },
     {
@@ -163,8 +163,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 118,
-      "transfersOutEvent": 451,
+      "transfersInEvent": 128,
+      "transfersOutEvent": 501,
       "eventPoints": 0
     },
     {
@@ -177,17 +177,17 @@
       "teamShort": "ARS",
       "teamId": 1,
       "position": "DEF",
-      "price": 5.6,
-      "priceChangeSeason": 0.1,
-      "priceChangeEvent": 0,
-      "ownership": 39.1,
+      "price": 5.5,
+      "priceChangeSeason": 0,
+      "priceChangeEvent": -0.1,
+      "ownership": 39,
       "form": 1.4,
       "totalPoints": 65,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 11879,
-      "transfersOutEvent": 118138,
+      "transfersInEvent": 12814,
+      "transfersOutEvent": 135898,
       "eventPoints": 0
     },
     {
@@ -209,8 +209,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 3842,
-      "transfersOutEvent": 371,
+      "transfersInEvent": 4417,
+      "transfersOutEvent": 410,
       "eventPoints": 7
     },
     {
@@ -226,14 +226,14 @@
       "price": 5.2,
       "priceChangeSeason": -0.3,
       "priceChangeEvent": 0,
-      "ownership": 3.4,
+      "ownership": 3.5,
       "form": 3.6,
       "totalPoints": 60,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 21282,
-      "transfersOutEvent": 2264,
+      "transfersInEvent": 25272,
+      "transfersOutEvent": 2446,
       "eventPoints": 8
     },
     {
@@ -255,8 +255,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 131,
-      "transfersOutEvent": 705,
+      "transfersInEvent": 143,
+      "transfersOutEvent": 764,
       "eventPoints": 0
     },
     {
@@ -272,14 +272,14 @@
       "price": 9.4,
       "priceChangeSeason": -0.1,
       "priceChangeEvent": 0,
-      "ownership": 4.6,
+      "ownership": 4.5,
       "form": 0,
       "totalPoints": 37,
       "status": "i",
       "news": "Thigh injury - Expected back 27 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 260,
-      "transfersOutEvent": 3166,
+      "transfersInEvent": 294,
+      "transfersOutEvent": 3374,
       "eventPoints": 0
     },
     {
@@ -301,8 +301,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 7133,
-      "transfersOutEvent": 15602,
+      "transfersInEvent": 7971,
+      "transfersOutEvent": 17685,
       "eventPoints": 4
     },
     {
@@ -324,8 +324,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 596,
-      "transfersOutEvent": 4069,
+      "transfersInEvent": 636,
+      "transfersOutEvent": 4551,
       "eventPoints": 1
     },
     {
@@ -341,14 +341,14 @@
       "price": 6.8,
       "priceChangeSeason": 0.3,
       "priceChangeEvent": 0.1,
-      "ownership": 19.7,
+      "ownership": 19.8,
       "form": 4.4,
       "totalPoints": 77,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 70510,
-      "transfersOutEvent": 21031,
+      "transfersInEvent": 78165,
+      "transfersOutEvent": 24774,
       "eventPoints": 2
     },
     {
@@ -370,8 +370,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1258,
-      "transfersOutEvent": 4888,
+      "transfersInEvent": 1412,
+      "transfersOutEvent": 5574,
       "eventPoints": 2
     },
     {
@@ -393,8 +393,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 107,
-      "transfersOutEvent": 349,
+      "transfersInEvent": 116,
+      "transfersOutEvent": 385,
       "eventPoints": 1
     },
     {
@@ -439,8 +439,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 38,
-      "transfersOutEvent": 170,
+      "transfersInEvent": 40,
+      "transfersOutEvent": 185,
       "eventPoints": 1
     },
     {
@@ -462,8 +462,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 65,
-      "transfersOutEvent": 95,
+      "transfersInEvent": 72,
+      "transfersOutEvent": 106,
       "eventPoints": 0
     },
     {
@@ -554,8 +554,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1057,
-      "transfersOutEvent": 2591,
+      "transfersInEvent": 1128,
+      "transfersOutEvent": 2854,
       "eventPoints": 0
     },
     {
@@ -571,14 +571,14 @@
       "price": 7.4,
       "priceChangeSeason": -0.1,
       "priceChangeEvent": 0,
-      "ownership": 6.6,
+      "ownership": 6.7,
       "form": 5,
       "totalPoints": 65,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 40935,
-      "transfersOutEvent": 7532,
+      "transfersInEvent": 49406,
+      "transfersOutEvent": 8336,
       "eventPoints": 8
     },
     {
@@ -617,14 +617,14 @@
       "price": 4.6,
       "priceChangeSeason": 0.1,
       "priceChangeEvent": 0,
-      "ownership": 16.8,
+      "ownership": 16.7,
       "form": 1,
       "totalPoints": 63,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 9834,
-      "transfersOutEvent": 49545,
+      "transfersInEvent": 11271,
+      "transfersOutEvent": 54915,
       "eventPoints": 1
     },
     {
@@ -646,8 +646,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 987,
-      "transfersOutEvent": 2730,
+      "transfersInEvent": 1107,
+      "transfersOutEvent": 3065,
       "eventPoints": 2
     },
     {
@@ -669,8 +669,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 8376,
-      "transfersOutEvent": 1898,
+      "transfersInEvent": 9960,
+      "transfersOutEvent": 2092,
       "eventPoints": 6
     },
     {
@@ -692,8 +692,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 53,
-      "transfersOutEvent": 90,
+      "transfersInEvent": 55,
+      "transfersOutEvent": 105,
       "eventPoints": 0
     },
     {
@@ -738,8 +738,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1201,
-      "transfersOutEvent": 2692,
+      "transfersInEvent": 1447,
+      "transfersOutEvent": 2951,
       "eventPoints": 6
     },
     {
@@ -761,8 +761,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 233,
-      "transfersOutEvent": 264,
+      "transfersInEvent": 258,
+      "transfersOutEvent": 310,
       "eventPoints": 1
     },
     {
@@ -784,8 +784,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 504,
-      "transfersOutEvent": 727,
+      "transfersInEvent": 738,
+      "transfersOutEvent": 783,
       "eventPoints": 8
     },
     {
@@ -808,7 +808,7 @@
       "news": "",
       "chanceOfPlayingNextRound": null,
       "transfersInEvent": 23,
-      "transfersOutEvent": 46,
+      "transfersOutEvent": 50,
       "eventPoints": 0
     },
     {
@@ -830,8 +830,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1226,
-      "transfersOutEvent": 579,
+      "transfersInEvent": 1738,
+      "transfersOutEvent": 650,
       "eventPoints": 8
     },
     {
@@ -853,8 +853,8 @@
       "status": "i",
       "news": "Hamstring injury - Expected back 2 Jan",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 30,
-      "transfersOutEvent": 3842,
+      "transfersInEvent": 32,
+      "transfersOutEvent": 4236,
       "eventPoints": 0
     },
     {
@@ -877,7 +877,7 @@
       "news": "Has joined Getafe on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 1080,
+      "transfersOutEvent": 1165,
       "eventPoints": 0
     },
     {
@@ -900,7 +900,7 @@
       "news": "Has joined Rangers on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 57,
+      "transfersOutEvent": 63,
       "eventPoints": 0
     },
     {
@@ -922,8 +922,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 482,
-      "transfersOutEvent": 1422,
+      "transfersInEvent": 513,
+      "transfersOutEvent": 1712,
       "eventPoints": 1
     },
     {
@@ -946,7 +946,7 @@
       "news": "Has joined Olympiakos permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 25,
+      "transfersOutEvent": 26,
       "eventPoints": 0
     },
     {
@@ -968,8 +968,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 2667,
-      "transfersOutEvent": 12851,
+      "transfersInEvent": 2970,
+      "transfersOutEvent": 15591,
       "eventPoints": 2
     },
     {
@@ -991,8 +991,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 90,
-      "transfersOutEvent": 241,
+      "transfersInEvent": 96,
+      "transfersOutEvent": 276,
       "eventPoints": 1
     },
     {
@@ -1005,17 +1005,17 @@
       "teamShort": "AVL",
       "teamId": 2,
       "position": "MID",
-      "price": 5,
-      "priceChangeSeason": 0,
-      "priceChangeEvent": 0,
+      "price": 4.9,
+      "priceChangeSeason": -0.1,
+      "priceChangeEvent": -0.1,
       "ownership": 0.3,
       "form": 2.4,
       "totalPoints": 49,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 216,
-      "transfersOutEvent": 833,
+      "transfersInEvent": 248,
+      "transfersOutEvent": 978,
       "eventPoints": 3
     },
     {
@@ -1038,7 +1038,7 @@
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 9,
-      "transfersOutEvent": 13,
+      "transfersOutEvent": 14,
       "eventPoints": 0
     },
     {
@@ -1083,8 +1083,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 108,
-      "transfersOutEvent": 475,
+      "transfersInEvent": 120,
+      "transfersOutEvent": 542,
       "eventPoints": 0
     },
     {
@@ -1106,8 +1106,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2105,
-      "transfersOutEvent": 1322,
+      "transfersInEvent": 2347,
+      "transfersOutEvent": 1532,
       "eventPoints": 0
     },
     {
@@ -1123,14 +1123,14 @@
       "price": 5,
       "priceChangeSeason": 0,
       "priceChangeEvent": 0,
-      "ownership": 2.4,
+      "ownership": 2.7,
       "form": 8.4,
       "totalPoints": 73,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 49600,
-      "transfersOutEvent": 4925,
+      "transfersInEvent": 78441,
+      "transfersOutEvent": 5131,
       "eventPoints": 15
     },
     {
@@ -1146,14 +1146,14 @@
       "price": 6.2,
       "priceChangeSeason": 0.2,
       "priceChangeEvent": 0,
-      "ownership": 8.2,
+      "ownership": 8.3,
       "form": 6.8,
       "totalPoints": 75,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 21451,
-      "transfersOutEvent": 20142,
+      "transfersInEvent": 32639,
+      "transfersOutEvent": 21217,
       "eventPoints": 11
     },
     {
@@ -1175,8 +1175,8 @@
       "status": "s",
       "news": "Suspended until 2 Jan",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 725,
-      "transfersOutEvent": 887,
+      "transfersInEvent": 729,
+      "transfersOutEvent": 1337,
       "eventPoints": -2
     },
     {
@@ -1199,7 +1199,7 @@
       "news": "Has joined Al Hilal permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 461,
+      "transfersOutEvent": 484,
       "eventPoints": 0
     },
     {
@@ -1221,8 +1221,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 324,
-      "transfersOutEvent": 272,
+      "transfersInEvent": 348,
+      "transfersOutEvent": 306,
       "eventPoints": 0
     },
     {
@@ -1244,8 +1244,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 14,
-      "transfersOutEvent": 332,
+      "transfersInEvent": 27,
+      "transfersOutEvent": 353,
       "eventPoints": 0
     },
     {
@@ -1261,14 +1261,14 @@
       "price": 7.1,
       "priceChangeSeason": 0.6,
       "priceChangeEvent": 0,
-      "ownership": 31.2,
+      "ownership": 31.1,
       "form": 5.4,
       "totalPoints": 83,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 70950,
-      "transfersOutEvent": 50768,
+      "transfersInEvent": 77173,
+      "transfersOutEvent": 70584,
       "eventPoints": 2
     },
     {
@@ -1290,8 +1290,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 536,
-      "transfersOutEvent": 1365,
+      "transfersInEvent": 585,
+      "transfersOutEvent": 1619,
       "eventPoints": 0
     },
     {
@@ -1313,8 +1313,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 38,
-      "transfersOutEvent": 33,
+      "transfersInEvent": 39,
+      "transfersOutEvent": 35,
       "eventPoints": 0
     },
     {
@@ -1336,8 +1336,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 4209,
-      "transfersOutEvent": 6039,
+      "transfersInEvent": 5343,
+      "transfersOutEvent": 6683,
       "eventPoints": 7
     },
     {
@@ -1359,8 +1359,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 60,
-      "transfersOutEvent": 112,
+      "transfersInEvent": 67,
+      "transfersOutEvent": 131,
       "eventPoints": 0
     },
     {
@@ -1383,7 +1383,7 @@
       "news": "Has joined Oxford United on loan until January",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 34,
+      "transfersOutEvent": 37,
       "eventPoints": 0
     },
     {
@@ -1405,8 +1405,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 301,
-      "transfersOutEvent": 351,
+      "transfersInEvent": 328,
+      "transfersOutEvent": 396,
       "eventPoints": 1
     },
     {
@@ -1428,8 +1428,8 @@
       "status": "i",
       "news": "Unspecified injury - Expected back 16 Jan",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 22,
-      "transfersOutEvent": 432,
+      "transfersInEvent": 23,
+      "transfersOutEvent": 478,
       "eventPoints": 0
     },
     {
@@ -1451,8 +1451,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 336,
-      "transfersOutEvent": 91,
+      "transfersInEvent": 418,
+      "transfersOutEvent": 103,
       "eventPoints": 6
     },
     {
@@ -1474,8 +1474,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 590,
-      "transfersOutEvent": 792,
+      "transfersInEvent": 635,
+      "transfersOutEvent": 1020,
       "eventPoints": 1
     },
     {
@@ -1497,8 +1497,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 253,
-      "transfersOutEvent": 401,
+      "transfersInEvent": 285,
+      "transfersOutEvent": 449,
       "eventPoints": 0
     },
     {
@@ -1520,8 +1520,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 81,
-      "transfersOutEvent": 24,
+      "transfersInEvent": 89,
+      "transfersOutEvent": 30,
       "eventPoints": 0
     },
     {
@@ -1543,8 +1543,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 3497,
-      "transfersOutEvent": 4603,
+      "transfersInEvent": 3922,
+      "transfersOutEvent": 5267,
       "eventPoints": 2
     },
     {
@@ -1566,8 +1566,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 690,
-      "transfersOutEvent": 2802,
+      "transfersInEvent": 792,
+      "transfersOutEvent": 3108,
       "eventPoints": 0
     },
     {
@@ -1590,7 +1590,7 @@
       "news": "Has joined MK Dons permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 81,
+      "transfersOutEvent": 90,
       "eventPoints": 0
     },
     {
@@ -1612,8 +1612,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 50014,
-      "transfersOutEvent": 11539,
+      "transfersInEvent": 54099,
+      "transfersOutEvent": 13352,
       "eventPoints": 5
     },
     {
@@ -1635,8 +1635,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1175,
-      "transfersOutEvent": 7253,
+      "transfersInEvent": 1287,
+      "transfersOutEvent": 8248,
       "eventPoints": 2
     },
     {
@@ -1658,8 +1658,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 155,
-      "transfersOutEvent": 170,
+      "transfersInEvent": 165,
+      "transfersOutEvent": 193,
       "eventPoints": 1
     },
     {
@@ -1681,8 +1681,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 48,
-      "transfersOutEvent": 33,
+      "transfersInEvent": 57,
+      "transfersOutEvent": 35,
       "eventPoints": 0
     },
     {
@@ -1704,8 +1704,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 748,
-      "transfersOutEvent": 526,
+      "transfersInEvent": 822,
+      "transfersOutEvent": 613,
       "eventPoints": 6
     },
     {
@@ -1750,8 +1750,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 179,
-      "transfersOutEvent": 300,
+      "transfersInEvent": 193,
+      "transfersOutEvent": 332,
       "eventPoints": 0
     },
     {
@@ -1773,8 +1773,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 509,
-      "transfersOutEvent": 10082,
+      "transfersInEvent": 571,
+      "transfersOutEvent": 11218,
       "eventPoints": 1
     },
     {
@@ -1787,17 +1787,17 @@
       "teamShort": "BOU",
       "teamId": 3,
       "position": "MID",
-      "price": 6.9,
-      "priceChangeSeason": 0.9,
-      "priceChangeEvent": 0,
-      "ownership": 36.2,
+      "price": 6.8,
+      "priceChangeSeason": 0.8,
+      "priceChangeEvent": -0.1,
+      "ownership": 35.8,
       "form": 3.6,
       "totalPoints": 84,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 13782,
-      "transfersOutEvent": 180301,
+      "transfersInEvent": 14668,
+      "transfersOutEvent": 215197,
       "eventPoints": 3
     },
     {
@@ -1819,8 +1819,8 @@
       "status": "d",
       "news": "Head injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 235,
-      "transfersOutEvent": 5463,
+      "transfersInEvent": 242,
+      "transfersOutEvent": 6058,
       "eventPoints": 1
     },
     {
@@ -1842,8 +1842,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1807,
-      "transfersOutEvent": 7240,
+      "transfersInEvent": 1958,
+      "transfersOutEvent": 8190,
       "eventPoints": 2
     },
     {
@@ -1865,8 +1865,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 67,
-      "transfersOutEvent": 208,
+      "transfersInEvent": 73,
+      "transfersOutEvent": 228,
       "eventPoints": 0
     },
     {
@@ -1888,8 +1888,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 69,
-      "transfersOutEvent": 85,
+      "transfersInEvent": 76,
+      "transfersOutEvent": 93,
       "eventPoints": 0
     },
     {
@@ -1911,8 +1911,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 496,
-      "transfersOutEvent": 450,
+      "transfersInEvent": 522,
+      "transfersOutEvent": 504,
       "eventPoints": 6
     },
     {
@@ -1934,8 +1934,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 69,
-      "transfersOutEvent": 86,
+      "transfersInEvent": 76,
+      "transfersOutEvent": 93,
       "eventPoints": 1
     },
     {
@@ -1957,8 +1957,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 45,
-      "transfersOutEvent": 214,
+      "transfersInEvent": 46,
+      "transfersOutEvent": 239,
       "eventPoints": 0
     },
     {
@@ -2003,8 +2003,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 166,
-      "transfersOutEvent": 143,
+      "transfersInEvent": 184,
+      "transfersOutEvent": 162,
       "eventPoints": 3
     },
     {
@@ -2026,8 +2026,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1075,
-      "transfersOutEvent": 7474,
+      "transfersInEvent": 1193,
+      "transfersOutEvent": 8245,
       "eventPoints": 1
     },
     {
@@ -2043,14 +2043,14 @@
       "price": 6.8,
       "priceChangeSeason": 0.8,
       "priceChangeEvent": 0,
-      "ownership": 31.4,
+      "ownership": 31,
       "form": 3,
       "totalPoints": 82,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 16615,
-      "transfersOutEvent": 228058,
+      "transfersInEvent": 17674,
+      "transfersOutEvent": 264589,
       "eventPoints": 2
     },
     {
@@ -2073,7 +2073,7 @@
       "news": "Has joined Getafe permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 3,
+      "transfersOutEvent": 4,
       "eventPoints": 0
     },
     {
@@ -2095,8 +2095,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 545,
-      "transfersOutEvent": 490,
+      "transfersInEvent": 593,
+      "transfersOutEvent": 535,
       "eventPoints": 0
     },
     {
@@ -2118,8 +2118,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 26909,
-      "transfersOutEvent": 3809,
+      "transfersInEvent": 29655,
+      "transfersOutEvent": 4564,
       "eventPoints": 10
     },
     {
@@ -2142,7 +2142,7 @@
       "news": "Ankle injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 5,
-      "transfersOutEvent": 85,
+      "transfersOutEvent": 91,
       "eventPoints": 0
     },
     {
@@ -2164,8 +2164,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 104,
-      "transfersOutEvent": 128,
+      "transfersInEvent": 118,
+      "transfersOutEvent": 136,
       "eventPoints": 0
     },
     {
@@ -2187,8 +2187,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 59,
-      "transfersOutEvent": 92,
+      "transfersInEvent": 70,
+      "transfersOutEvent": 100,
       "eventPoints": 0
     },
     {
@@ -2210,8 +2210,8 @@
       "status": "s",
       "news": "Suspended until 30 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 1505,
-      "transfersOutEvent": 49610,
+      "transfersInEvent": 1603,
+      "transfersOutEvent": 53744,
       "eventPoints": -4
     },
     {
@@ -2233,8 +2233,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 2722,
-      "transfersOutEvent": 205,
+      "transfersInEvent": 3109,
+      "transfersOutEvent": 235,
       "eventPoints": 0
     },
     {
@@ -2256,8 +2256,8 @@
       "status": "i",
       "news": "Knee injury - Expected back 26 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 35,
-      "transfersOutEvent": 569,
+      "transfersInEvent": 42,
+      "transfersOutEvent": 618,
       "eventPoints": 0
     },
     {
@@ -2279,8 +2279,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 5180,
-      "transfersOutEvent": 1297,
+      "transfersInEvent": 5813,
+      "transfersOutEvent": 1477,
       "eventPoints": 0
     },
     {
@@ -2296,14 +2296,14 @@
       "price": 5.7,
       "priceChangeSeason": 0.2,
       "priceChangeEvent": 0.1,
-      "ownership": 4.2,
+      "ownership": 4.3,
       "form": 5.7,
       "totalPoints": 73,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 38676,
-      "transfersOutEvent": 10214,
+      "transfersInEvent": 42585,
+      "transfersOutEvent": 11614,
       "eventPoints": 2
     },
     {
@@ -2325,8 +2325,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 34760,
-      "transfersOutEvent": 5702,
+      "transfersInEvent": 40501,
+      "transfersOutEvent": 6405,
       "eventPoints": 2
     },
     {
@@ -2342,14 +2342,14 @@
       "price": 4.5,
       "priceChangeSeason": 0,
       "priceChangeEvent": 0,
-      "ownership": 7.2,
+      "ownership": 7.3,
       "form": 4.2,
       "totalPoints": 59,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 21018,
-      "transfersOutEvent": 7838,
+      "transfersInEvent": 23918,
+      "transfersOutEvent": 8790,
       "eventPoints": 0
     },
     {
@@ -2372,7 +2372,7 @@
       "news": "Hip injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 3,
-      "transfersOutEvent": 82,
+      "transfersOutEvent": 92,
       "eventPoints": 0
     },
     {
@@ -2395,7 +2395,7 @@
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 8,
-      "transfersOutEvent": 56,
+      "transfersOutEvent": 66,
       "eventPoints": 0
     },
     {
@@ -2417,8 +2417,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 24,
-      "transfersOutEvent": 21,
+      "transfersInEvent": 25,
+      "transfersOutEvent": 22,
       "eventPoints": 0
     },
     {
@@ -2440,8 +2440,8 @@
       "status": "i",
       "news": "Ankle injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 3,
-      "transfersOutEvent": 679,
+      "transfersInEvent": 5,
+      "transfersOutEvent": 753,
       "eventPoints": 0
     },
     {
@@ -2463,8 +2463,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 3223,
-      "transfersOutEvent": 33159,
+      "transfersInEvent": 3643,
+      "transfersOutEvent": 36771,
       "eventPoints": 1
     },
     {
@@ -2480,14 +2480,14 @@
       "price": 6.3,
       "priceChangeSeason": -0.2,
       "priceChangeEvent": 0,
-      "ownership": 3.7,
+      "ownership": 3.8,
       "form": 7,
       "totalPoints": 68,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 80015,
-      "transfersOutEvent": 2580,
+      "transfersInEvent": 92542,
+      "transfersOutEvent": 2973,
       "eventPoints": 7
     },
     {
@@ -2509,8 +2509,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 863,
-      "transfersOutEvent": 704,
+      "transfersInEvent": 984,
+      "transfersOutEvent": 801,
       "eventPoints": 1
     },
     {
@@ -2532,8 +2532,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 69,
-      "transfersOutEvent": 79,
+      "transfersInEvent": 78,
+      "transfersOutEvent": 83,
       "eventPoints": 1
     },
     {
@@ -2555,8 +2555,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1620,
-      "transfersOutEvent": 3181,
+      "transfersInEvent": 1749,
+      "transfersOutEvent": 3639,
       "eventPoints": 2
     },
     {
@@ -2601,8 +2601,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 30,
-      "transfersOutEvent": 45,
+      "transfersInEvent": 33,
+      "transfersOutEvent": 49,
       "eventPoints": 0
     },
     {
@@ -2624,8 +2624,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 383,
-      "transfersOutEvent": 409,
+      "transfersInEvent": 419,
+      "transfersOutEvent": 458,
       "eventPoints": 1
     },
     {
@@ -2647,7 +2647,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 22,
+      "transfersInEvent": 23,
       "transfersOutEvent": 13,
       "eventPoints": 0
     },
@@ -2670,8 +2670,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 5088,
-      "transfersOutEvent": 1454,
+      "transfersInEvent": 5840,
+      "transfersOutEvent": 1706,
       "eventPoints": 2
     },
     {
@@ -2687,14 +2687,14 @@
       "price": 7.8,
       "priceChangeSeason": -0.2,
       "priceChangeEvent": 0,
-      "ownership": 8.6,
+      "ownership": 8.7,
       "form": 2.7,
       "totalPoints": 46,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 79389,
-      "transfersOutEvent": 5550,
+      "transfersInEvent": 93730,
+      "transfersOutEvent": 6270,
       "eventPoints": 5
     },
     {
@@ -2716,8 +2716,8 @@
       "status": "i",
       "news": "Foot injury - Expected back 26 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 53,
-      "transfersOutEvent": 586,
+      "transfersInEvent": 57,
+      "transfersOutEvent": 628,
       "eventPoints": 0
     },
     {
@@ -2739,8 +2739,8 @@
       "status": "i",
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 17,
-      "transfersOutEvent": 459,
+      "transfersInEvent": 19,
+      "transfersOutEvent": 496,
       "eventPoints": 0
     },
     {
@@ -2762,8 +2762,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 805,
-      "transfersOutEvent": 5137,
+      "transfersInEvent": 891,
+      "transfersOutEvent": 5759,
       "eventPoints": 2
     },
     {
@@ -2785,8 +2785,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 210,
-      "transfersOutEvent": 160,
+      "transfersInEvent": 233,
+      "transfersOutEvent": 178,
       "eventPoints": 1
     },
     {
@@ -2808,8 +2808,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 66,
-      "transfersOutEvent": 79,
+      "transfersInEvent": 74,
+      "transfersOutEvent": 86,
       "eventPoints": 0
     },
     {
@@ -2831,8 +2831,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 67,
-      "transfersOutEvent": 44,
+      "transfersInEvent": 71,
+      "transfersOutEvent": 49,
       "eventPoints": 0
     },
     {
@@ -2854,8 +2854,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 191,
-      "transfersOutEvent": 164,
+      "transfersInEvent": 213,
+      "transfersOutEvent": 180,
       "eventPoints": 0
     },
     {
@@ -2868,17 +2868,17 @@
       "teamShort": "BHA",
       "teamId": 5,
       "position": "GKP",
-      "price": 4.9,
-      "priceChangeSeason": 0.4,
-      "priceChangeEvent": 0,
-      "ownership": 28.4,
+      "price": 5,
+      "priceChangeSeason": 0.5,
+      "priceChangeEvent": 0.1,
+      "ownership": 28.5,
       "form": 5.5,
       "totalPoints": 90,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 47138,
-      "transfersOutEvent": 10364,
+      "transfersInEvent": 53592,
+      "transfersOutEvent": 11485,
       "eventPoints": 8
     },
     {
@@ -2900,8 +2900,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 2182,
-      "transfersOutEvent": 4400,
+      "transfersInEvent": 2422,
+      "transfersOutEvent": 4961,
       "eventPoints": 0
     },
     {
@@ -2923,8 +2923,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2637,
-      "transfersOutEvent": 1437,
+      "transfersInEvent": 3003,
+      "transfersOutEvent": 1608,
       "eventPoints": 6
     },
     {
@@ -2946,8 +2946,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1787,
-      "transfersOutEvent": 608,
+      "transfersInEvent": 2093,
+      "transfersOutEvent": 676,
       "eventPoints": 9
     },
     {
@@ -2969,8 +2969,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 64252,
-      "transfersOutEvent": 6004,
+      "transfersInEvent": 72218,
+      "transfersOutEvent": 6411,
       "eventPoints": 14
     },
     {
@@ -2992,8 +2992,8 @@
       "status": "i",
       "news": "Hip injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 22,
-      "transfersOutEvent": 3054,
+      "transfersInEvent": 25,
+      "transfersOutEvent": 3292,
       "eventPoints": 0
     },
     {
@@ -3015,8 +3015,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 25,
-      "transfersOutEvent": 37,
+      "transfersInEvent": 26,
+      "transfersOutEvent": 41,
       "eventPoints": 0
     },
     {
@@ -3039,7 +3039,7 @@
       "news": "Has joined Burnley permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 9,
+      "transfersOutEvent": 10,
       "eventPoints": 0
     },
     {
@@ -3061,8 +3061,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 107,
-      "transfersOutEvent": 255,
+      "transfersInEvent": 116,
+      "transfersOutEvent": 273,
       "eventPoints": 1
     },
     {
@@ -3084,8 +3084,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 120,
-      "transfersOutEvent": 153,
+      "transfersInEvent": 134,
+      "transfersOutEvent": 164,
       "eventPoints": 0
     },
     {
@@ -3107,8 +3107,8 @@
       "status": "i",
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 14,
-      "transfersOutEvent": 28,
+      "transfersInEvent": 16,
+      "transfersOutEvent": 29,
       "eventPoints": 0
     },
     {
@@ -3130,8 +3130,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 304,
-      "transfersOutEvent": 121,
+      "transfersInEvent": 339,
+      "transfersOutEvent": 134,
       "eventPoints": 6
     },
     {
@@ -3153,8 +3153,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 540,
-      "transfersOutEvent": 942,
+      "transfersInEvent": 618,
+      "transfersOutEvent": 1064,
       "eventPoints": 2
     },
     {
@@ -3176,8 +3176,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 40171,
-      "transfersOutEvent": 15790,
+      "transfersInEvent": 45247,
+      "transfersOutEvent": 17520,
       "eventPoints": 8
     },
     {
@@ -3199,8 +3199,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 376,
-      "transfersOutEvent": 706,
+      "transfersInEvent": 417,
+      "transfersOutEvent": 792,
       "eventPoints": 1
     },
     {
@@ -3222,8 +3222,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 55,
-      "transfersOutEvent": 59,
+      "transfersInEvent": 59,
+      "transfersOutEvent": 64,
       "eventPoints": 0
     },
     {
@@ -3239,14 +3239,14 @@
       "price": 5,
       "priceChangeSeason": 0,
       "priceChangeEvent": 0,
-      "ownership": 5.4,
+      "ownership": 5.5,
       "form": 6.3,
       "totalPoints": 89,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 69403,
-      "transfersOutEvent": 3805,
+      "transfersInEvent": 78612,
+      "transfersOutEvent": 4162,
       "eventPoints": 16
     },
     {
@@ -3291,8 +3291,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 631,
-      "transfersOutEvent": 10550,
+      "transfersInEvent": 698,
+      "transfersOutEvent": 11816,
       "eventPoints": 1
     },
     {
@@ -3314,8 +3314,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 105,
-      "transfersOutEvent": 133,
+      "transfersInEvent": 114,
+      "transfersOutEvent": 149,
       "eventPoints": 0
     },
     {
@@ -3338,7 +3338,7 @@
       "news": "Has joined Leicester City on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 26,
+      "transfersOutEvent": 28,
       "eventPoints": 0
     },
     {
@@ -3383,8 +3383,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 75,
-      "transfersOutEvent": 210,
+      "transfersInEvent": 81,
+      "transfersOutEvent": 234,
       "eventPoints": 0
     },
     {
@@ -3407,7 +3407,7 @@
       "news": "Unspecified injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 7,
-      "transfersOutEvent": 19,
+      "transfersOutEvent": 24,
       "eventPoints": 0
     },
     {
@@ -3430,7 +3430,7 @@
       "news": "Lack of match fitness - 50% chance of playing",
       "chanceOfPlayingNextRound": 50,
       "transfersInEvent": 8,
-      "transfersOutEvent": 9,
+      "transfersOutEvent": 10,
       "eventPoints": 0
     },
     {
@@ -3452,8 +3452,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 7522,
-      "transfersOutEvent": 20045,
+      "transfersInEvent": 8364,
+      "transfersOutEvent": 22816,
       "eventPoints": 2
     },
     {
@@ -3476,7 +3476,7 @@
       "news": "Ankle injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 12,
-      "transfersOutEvent": 24,
+      "transfersOutEvent": 27,
       "eventPoints": 0
     },
     {
@@ -3498,8 +3498,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 496,
-      "transfersOutEvent": 217,
+      "transfersInEvent": 595,
+      "transfersOutEvent": 236,
       "eventPoints": 6
     },
     {
@@ -3521,8 +3521,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 40171,
-      "transfersOutEvent": 14160,
+      "transfersInEvent": 44703,
+      "transfersOutEvent": 16028,
       "eventPoints": 6
     },
     {
@@ -3544,8 +3544,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 452,
-      "transfersOutEvent": 480,
+      "transfersInEvent": 486,
+      "transfersOutEvent": 520,
       "eventPoints": 0
     },
     {
@@ -3567,8 +3567,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 37,
-      "transfersOutEvent": 50,
+      "transfersInEvent": 42,
+      "transfersOutEvent": 53,
       "eventPoints": 1
     },
     {
@@ -3581,17 +3581,17 @@
       "teamShort": "BHA",
       "teamId": 5,
       "position": "MID",
-      "price": 4.3,
-      "priceChangeSeason": -0.2,
-      "priceChangeEvent": 0,
+      "price": 4.2,
+      "priceChangeSeason": -0.3,
+      "priceChangeEvent": -0.1,
       "ownership": 1.3,
       "form": 0,
       "totalPoints": 25,
       "status": "i",
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 71,
-      "transfersOutEvent": 4680,
+      "transfersInEvent": 101,
+      "transfersOutEvent": 5137,
       "eventPoints": 0
     },
     {
@@ -3613,8 +3613,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 36,
-      "transfersOutEvent": 84,
+      "transfersInEvent": 42,
+      "transfersOutEvent": 91,
       "eventPoints": 0
     },
     {
@@ -3659,8 +3659,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 171,
-      "transfersOutEvent": 97,
+      "transfersInEvent": 184,
+      "transfersOutEvent": 108,
       "eventPoints": 6
     },
     {
@@ -3682,8 +3682,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 10,
-      "transfersOutEvent": 18,
+      "transfersInEvent": 12,
+      "transfersOutEvent": 21,
       "eventPoints": 0
     },
     {
@@ -3705,8 +3705,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 58,
-      "transfersOutEvent": 64,
+      "transfersInEvent": 64,
+      "transfersOutEvent": 72,
       "eventPoints": 0
     },
     {
@@ -3728,8 +3728,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 8678,
-      "transfersOutEvent": 1645,
+      "transfersInEvent": 9496,
+      "transfersOutEvent": 1963,
       "eventPoints": 1
     },
     {
@@ -3751,8 +3751,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 59885,
-      "transfersOutEvent": 25454,
+      "transfersInEvent": 66274,
+      "transfersOutEvent": 34857,
       "eventPoints": 2
     },
     {
@@ -3774,8 +3774,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 284,
-      "transfersOutEvent": 2252,
+      "transfersInEvent": 297,
+      "transfersOutEvent": 2583,
       "eventPoints": 0
     },
     {
@@ -3797,8 +3797,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1315,
-      "transfersOutEvent": 798,
+      "transfersInEvent": 1417,
+      "transfersOutEvent": 883,
       "eventPoints": 2
     },
     {
@@ -3821,7 +3821,7 @@
       "news": "Has joined Como on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 178,
+      "transfersOutEvent": 196,
       "eventPoints": 0
     },
     {
@@ -3867,7 +3867,7 @@
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 26,
-      "transfersOutEvent": 1575,
+      "transfersOutEvent": 1688,
       "eventPoints": 0
     },
     {
@@ -3912,8 +3912,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 391,
-      "transfersOutEvent": 454,
+      "transfersInEvent": 458,
+      "transfersOutEvent": 496,
       "eventPoints": 1
     },
     {
@@ -3935,8 +3935,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 385,
-      "transfersOutEvent": 450,
+      "transfersInEvent": 407,
+      "transfersOutEvent": 530,
       "eventPoints": 0
     },
     {
@@ -3982,7 +3982,7 @@
       "news": "Back injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 7,
-      "transfersOutEvent": 505,
+      "transfersOutEvent": 550,
       "eventPoints": 0
     },
     {
@@ -4004,8 +4004,8 @@
       "status": "s",
       "news": "Suspended until 30 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 6782,
-      "transfersOutEvent": 1991,
+      "transfersInEvent": 6793,
+      "transfersOutEvent": 3311,
       "eventPoints": 0
     },
     {
@@ -4028,7 +4028,7 @@
       "news": "Has joined Real Sociedad on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 8,
+      "transfersOutEvent": 10,
       "eventPoints": 0
     },
     {
@@ -4050,8 +4050,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 3264,
-      "transfersOutEvent": 629,
+      "transfersInEvent": 3926,
+      "transfersOutEvent": 770,
       "eventPoints": 1
     },
     {
@@ -4073,8 +4073,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1417,
-      "transfersOutEvent": 536,
+      "transfersInEvent": 1497,
+      "transfersOutEvent": 660,
       "eventPoints": 0
     },
     {
@@ -4096,8 +4096,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 20865,
-      "transfersOutEvent": 17227,
+      "transfersInEvent": 22456,
+      "transfersOutEvent": 22445,
       "eventPoints": 1
     },
     {
@@ -4119,8 +4119,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 34150,
-      "transfersOutEvent": 6602,
+      "transfersInEvent": 37660,
+      "transfersOutEvent": 8737,
       "eventPoints": 2
     },
     {
@@ -4142,8 +4142,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 2291,
-      "transfersOutEvent": 2723,
+      "transfersInEvent": 2528,
+      "transfersOutEvent": 3221,
       "eventPoints": 2
     },
     {
@@ -4166,7 +4166,7 @@
       "news": "Unspecified injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
       "transfersInEvent": 37,
-      "transfersOutEvent": 16,
+      "transfersOutEvent": 20,
       "eventPoints": 0
     },
     {
@@ -4188,8 +4188,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 4052,
-      "transfersOutEvent": 1666,
+      "transfersInEvent": 4508,
+      "transfersOutEvent": 1935,
       "eventPoints": 4
     },
     {
@@ -4211,8 +4211,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 280,
-      "transfersOutEvent": 369,
+      "transfersInEvent": 300,
+      "transfersOutEvent": 426,
       "eventPoints": 2
     },
     {
@@ -4235,7 +4235,7 @@
       "news": "Has joined RC Strasbourg on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 53,
+      "transfersOutEvent": 56,
       "eventPoints": 0
     },
     {
@@ -4257,8 +4257,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 18,
-      "transfersOutEvent": 30,
+      "transfersInEvent": 19,
+      "transfersOutEvent": 36,
       "eventPoints": 0
     },
     {
@@ -4274,14 +4274,14 @@
       "price": 7.5,
       "priceChangeSeason": 0,
       "priceChangeEvent": 0,
-      "ownership": 23.1,
+      "ownership": 23.4,
       "form": 0.2,
       "totalPoints": 48,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 76913,
-      "transfersOutEvent": 16264,
+      "transfersInEvent": 111495,
+      "transfersOutEvent": 16976,
       "eventPoints": 1
     },
     {
@@ -4304,7 +4304,7 @@
       "news": "Has joined RB Leipzig permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 59,
+      "transfersOutEvent": 62,
       "eventPoints": 0
     },
     {
@@ -4326,8 +4326,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 357,
-      "transfersOutEvent": 462,
+      "transfersInEvent": 390,
+      "transfersOutEvent": 502,
       "eventPoints": 0
     },
     {
@@ -4349,8 +4349,8 @@
       "status": "i",
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 413,
-      "transfersOutEvent": 12156,
+      "transfersInEvent": 442,
+      "transfersOutEvent": 13448,
       "eventPoints": 0
     },
     {
@@ -4372,8 +4372,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1934,
-      "transfersOutEvent": 1443,
+      "transfersInEvent": 2092,
+      "transfersOutEvent": 1635,
       "eventPoints": 0
     },
     {
@@ -4395,8 +4395,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 107,
-      "transfersOutEvent": 548,
+      "transfersInEvent": 114,
+      "transfersOutEvent": 611,
       "eventPoints": 0
     },
     {
@@ -4441,8 +4441,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 33,
-      "transfersOutEvent": 63,
+      "transfersInEvent": 34,
+      "transfersOutEvent": 67,
       "eventPoints": 0
     },
     {
@@ -4464,8 +4464,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1067,
-      "transfersOutEvent": 224,
+      "transfersInEvent": 1262,
+      "transfersOutEvent": 269,
       "eventPoints": 1
     },
     {
@@ -4487,8 +4487,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 33,
-      "transfersOutEvent": 32,
+      "transfersInEvent": 40,
+      "transfersOutEvent": 33,
       "eventPoints": 0
     },
     {
@@ -4510,8 +4510,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 180,
-      "transfersOutEvent": 142,
+      "transfersInEvent": 205,
+      "transfersOutEvent": 160,
       "eventPoints": 0
     },
     {
@@ -4533,8 +4533,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 32,
-      "transfersOutEvent": 18,
+      "transfersInEvent": 38,
+      "transfersOutEvent": 21,
       "eventPoints": 0
     },
     {
@@ -4556,8 +4556,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 74,
-      "transfersOutEvent": 214,
+      "transfersInEvent": 85,
+      "transfersOutEvent": 243,
       "eventPoints": 4
     },
     {
@@ -4579,8 +4579,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 60,
-      "transfersOutEvent": 73,
+      "transfersInEvent": 61,
+      "transfersOutEvent": 84,
       "eventPoints": 1
     },
     {
@@ -4602,8 +4602,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1620,
-      "transfersOutEvent": 951,
+      "transfersInEvent": 1821,
+      "transfersOutEvent": 1083,
       "eventPoints": 4
     },
     {
@@ -4626,7 +4626,7 @@
       "news": "not included in squad.",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 679,
+      "transfersOutEvent": 762,
       "eventPoints": 0
     },
     {
@@ -4648,8 +4648,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 80,
-      "transfersOutEvent": 206,
+      "transfersInEvent": 84,
+      "transfersOutEvent": 225,
       "eventPoints": 0
     },
     {
@@ -4671,8 +4671,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2647,
-      "transfersOutEvent": 5868,
+      "transfersInEvent": 3036,
+      "transfersOutEvent": 6642,
       "eventPoints": 4
     },
     {
@@ -4695,7 +4695,7 @@
       "news": "Has joined Sheffield United on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 117,
+      "transfersOutEvent": 130,
       "eventPoints": 0
     },
     {
@@ -4717,8 +4717,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 6551,
-      "transfersOutEvent": 7668,
+      "transfersInEvent": 7319,
+      "transfersOutEvent": 8668,
       "eventPoints": 2
     },
     {
@@ -4740,8 +4740,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 202,
-      "transfersOutEvent": 1915,
+      "transfersInEvent": 227,
+      "transfersOutEvent": 2180,
       "eventPoints": 0
     },
     {
@@ -4763,8 +4763,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 28,
-      "transfersOutEvent": 77,
+      "transfersInEvent": 29,
+      "transfersOutEvent": 86,
       "eventPoints": 0
     },
     {
@@ -4786,8 +4786,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 54,
-      "transfersOutEvent": 95,
+      "transfersInEvent": 57,
+      "transfersOutEvent": 109,
       "eventPoints": 0
     },
     {
@@ -4809,8 +4809,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 15,
-      "transfersOutEvent": 48,
+      "transfersInEvent": 17,
+      "transfersOutEvent": 52,
       "eventPoints": 0
     },
     {
@@ -4833,7 +4833,7 @@
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 17,
-      "transfersOutEvent": 99,
+      "transfersOutEvent": 107,
       "eventPoints": 0
     },
     {
@@ -4878,8 +4878,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 868,
-      "transfersOutEvent": 230,
+      "transfersInEvent": 963,
+      "transfersOutEvent": 258,
       "eventPoints": 2
     },
     {
@@ -4895,14 +4895,14 @@
       "price": 5.1,
       "priceChangeSeason": 0.1,
       "priceChangeEvent": 0,
-      "ownership": 4.3,
+      "ownership": 4.2,
       "form": 4.8,
       "totalPoints": 73,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 6179,
-      "transfersOutEvent": 24857,
+      "transfersInEvent": 6666,
+      "transfersOutEvent": 28647,
       "eventPoints": 2
     },
     {
@@ -4924,8 +4924,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 97,
-      "transfersOutEvent": 202,
+      "transfersInEvent": 102,
+      "transfersOutEvent": 223,
       "eventPoints": 0
     },
     {
@@ -4947,8 +4947,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 497,
-      "transfersOutEvent": 234,
+      "transfersInEvent": 526,
+      "transfersOutEvent": 276,
       "eventPoints": 8
     },
     {
@@ -4970,8 +4970,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 14,
-      "transfersOutEvent": 65,
+      "transfersInEvent": 15,
+      "transfersOutEvent": 73,
       "eventPoints": 0
     },
     {
@@ -4994,7 +4994,7 @@
       "news": "Ankle injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 6,
-      "transfersOutEvent": 8,
+      "transfersOutEvent": 10,
       "eventPoints": 0
     },
     {
@@ -5016,8 +5016,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 89,
-      "transfersOutEvent": 46,
+      "transfersInEvent": 94,
+      "transfersOutEvent": 55,
       "eventPoints": 7
     },
     {
@@ -5039,8 +5039,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 42,
-      "transfersOutEvent": 284,
+      "transfersInEvent": 44,
+      "transfersOutEvent": 318,
       "eventPoints": 0
     },
     {
@@ -5063,7 +5063,7 @@
       "news": "",
       "chanceOfPlayingNextRound": null,
       "transfersInEvent": 4,
-      "transfersOutEvent": 48,
+      "transfersOutEvent": 55,
       "eventPoints": 0
     },
     {
@@ -5086,7 +5086,7 @@
       "news": "Has joined Burton Albion on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 48,
+      "transfersOutEvent": 51,
       "eventPoints": 0
     },
     {
@@ -5109,7 +5109,7 @@
       "news": "Has joined Oxford United on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 146,
+      "transfersOutEvent": 160,
       "eventPoints": 0
     },
     {
@@ -5132,7 +5132,7 @@
       "news": "Lack of match fitness - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 17,
-      "transfersOutEvent": 30,
+      "transfersOutEvent": 32,
       "eventPoints": 0
     },
     {
@@ -5154,8 +5154,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 3743,
-      "transfersOutEvent": 3435,
+      "transfersInEvent": 4158,
+      "transfersOutEvent": 3889,
       "eventPoints": 2
     },
     {
@@ -5177,8 +5177,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 934,
-      "transfersOutEvent": 942,
+      "transfersInEvent": 1031,
+      "transfersOutEvent": 1044,
       "eventPoints": 0
     },
     {
@@ -5247,7 +5247,7 @@
       "news": "Ankle injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 17,
-      "transfersOutEvent": 314,
+      "transfersOutEvent": 340,
       "eventPoints": 0
     },
     {
@@ -5269,8 +5269,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 65,
-      "transfersOutEvent": 107,
+      "transfersInEvent": 72,
+      "transfersOutEvent": 123,
       "eventPoints": 0
     },
     {
@@ -5292,8 +5292,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 53,
-      "transfersOutEvent": 41,
+      "transfersInEvent": 55,
+      "transfersOutEvent": 44,
       "eventPoints": 7
     },
     {
@@ -5315,8 +5315,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 217,
-      "transfersOutEvent": 674,
+      "transfersInEvent": 248,
+      "transfersOutEvent": 733,
       "eventPoints": 1
     },
     {
@@ -5338,8 +5338,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 357,
-      "transfersOutEvent": 550,
+      "transfersInEvent": 408,
+      "transfersOutEvent": 635,
       "eventPoints": 0
     },
     {
@@ -5362,7 +5362,7 @@
       "news": "",
       "chanceOfPlayingNextRound": null,
       "transfersInEvent": 20,
-      "transfersOutEvent": 72,
+      "transfersOutEvent": 83,
       "eventPoints": 1
     },
     {
@@ -5384,8 +5384,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 553,
-      "transfersOutEvent": 374,
+      "transfersInEvent": 616,
+      "transfersOutEvent": 408,
       "eventPoints": 4
     },
     {
@@ -5407,8 +5407,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 24,
-      "transfersOutEvent": 26,
+      "transfersInEvent": 28,
+      "transfersOutEvent": 31,
       "eventPoints": 1
     },
     {
@@ -5430,8 +5430,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 231,
-      "transfersOutEvent": 132,
+      "transfersInEvent": 250,
+      "transfersOutEvent": 157,
       "eventPoints": 3
     },
     {
@@ -5453,8 +5453,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 540,
-      "transfersOutEvent": 817,
+      "transfersInEvent": 576,
+      "transfersOutEvent": 944,
       "eventPoints": 2
     },
     {
@@ -5476,8 +5476,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 59,
-      "transfersOutEvent": 169,
+      "transfersInEvent": 63,
+      "transfersOutEvent": 192,
       "eventPoints": 0
     },
     {
@@ -5499,8 +5499,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 156,
-      "transfersOutEvent": 608,
+      "transfersInEvent": 176,
+      "transfersOutEvent": 686,
       "eventPoints": 3
     },
     {
@@ -5522,8 +5522,8 @@
       "status": "d",
       "news": "Illness - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 34,
-      "transfersOutEvent": 250,
+      "transfersInEvent": 35,
+      "transfersOutEvent": 292,
       "eventPoints": 0
     },
     {
@@ -5545,8 +5545,8 @@
       "status": "d",
       "news": "Knee injury - 25% chance of playing",
       "chanceOfPlayingNextRound": 25,
-      "transfersInEvent": 19,
-      "transfersOutEvent": 12396,
+      "transfersInEvent": 22,
+      "transfersOutEvent": 13624,
       "eventPoints": 0
     },
     {
@@ -5591,8 +5591,8 @@
       "status": "i",
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 7,
-      "transfersOutEvent": 11,
+      "transfersInEvent": 9,
+      "transfersOutEvent": 13,
       "eventPoints": 0
     },
     {
@@ -5614,8 +5614,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 110,
-      "transfersOutEvent": 47,
+      "transfersInEvent": 118,
+      "transfersOutEvent": 54,
       "eventPoints": 3
     },
     {
@@ -5638,7 +5638,7 @@
       "news": "Groin injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 20,
-      "transfersOutEvent": 277,
+      "transfersOutEvent": 293,
       "eventPoints": 0
     },
     {
@@ -5660,8 +5660,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 189,
-      "transfersOutEvent": 716,
+      "transfersInEvent": 207,
+      "transfersOutEvent": 813,
       "eventPoints": 4
     },
     {
@@ -5683,8 +5683,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2019,
-      "transfersOutEvent": 2430,
+      "transfersInEvent": 2164,
+      "transfersOutEvent": 2754,
       "eventPoints": 5
     },
     {
@@ -5700,14 +5700,14 @@
       "price": 4.2,
       "priceChangeSeason": -0.3,
       "priceChangeEvent": 0,
-      "ownership": 4.7,
+      "ownership": 4.6,
       "form": 0.2,
       "totalPoints": 5,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 2704,
-      "transfersOutEvent": 8269,
+      "transfersInEvent": 3015,
+      "transfersOutEvent": 9351,
       "eventPoints": 0
     },
     {
@@ -5729,8 +5729,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 60,
-      "transfersOutEvent": 109,
+      "transfersInEvent": 72,
+      "transfersOutEvent": 121,
       "eventPoints": 9
     },
     {
@@ -5752,8 +5752,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 120,
-      "transfersOutEvent": 1359,
+      "transfersInEvent": 129,
+      "transfersOutEvent": 1528,
       "eventPoints": 3
     },
     {
@@ -5845,7 +5845,7 @@
       "news": "Unspecified injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
       "transfersInEvent": 5,
-      "transfersOutEvent": 87,
+      "transfersOutEvent": 95,
       "eventPoints": 0
     },
     {
@@ -5913,8 +5913,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 21,
-      "transfersOutEvent": 78,
+      "transfersInEvent": 23,
+      "transfersOutEvent": 87,
       "eventPoints": 0
     },
     {
@@ -5936,8 +5936,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 418,
-      "transfersOutEvent": 1276,
+      "transfersInEvent": 447,
+      "transfersOutEvent": 1399,
       "eventPoints": 0
     },
     {
@@ -5953,14 +5953,14 @@
       "price": 6.4,
       "priceChangeSeason": -0.1,
       "priceChangeEvent": 0,
-      "ownership": 3.5,
+      "ownership": 3.4,
       "form": 7,
       "totalPoints": 38,
       "status": "d",
       "news": "Thigh injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 8899,
-      "transfersOutEvent": 33718,
+      "transfersInEvent": 9221,
+      "transfersOutEvent": 39120,
       "eventPoints": 2
     },
     {
@@ -5982,8 +5982,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 169,
-      "transfersOutEvent": 442,
+      "transfersInEvent": 186,
+      "transfersOutEvent": 481,
       "eventPoints": 1
     },
     {
@@ -6028,8 +6028,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 20,
-      "transfersOutEvent": 81,
+      "transfersInEvent": 24,
+      "transfersOutEvent": 89,
       "eventPoints": 1
     },
     {
@@ -6051,8 +6051,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 123,
-      "transfersOutEvent": 886,
+      "transfersInEvent": 146,
+      "transfersOutEvent": 975,
       "eventPoints": 0
     },
     {
@@ -6074,8 +6074,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 34,
-      "transfersOutEvent": 69,
+      "transfersInEvent": 36,
+      "transfersOutEvent": 79,
       "eventPoints": 0
     },
     {
@@ -6097,8 +6097,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 57,
-      "transfersOutEvent": 308,
+      "transfersInEvent": 67,
+      "transfersOutEvent": 342,
       "eventPoints": 1
     },
     {
@@ -6121,7 +6121,7 @@
       "news": "",
       "chanceOfPlayingNextRound": null,
       "transfersInEvent": 7,
-      "transfersOutEvent": 12,
+      "transfersOutEvent": 13,
       "eventPoints": 0
     },
     {
@@ -6143,8 +6143,8 @@
       "status": "i",
       "news": "Hamstring injury - Expected back 6 Jan",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 9,
-      "transfersOutEvent": 71,
+      "transfersInEvent": 10,
+      "transfersOutEvent": 72,
       "eventPoints": 0
     },
     {
@@ -6166,8 +6166,8 @@
       "status": "d",
       "news": "Leg injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 83,
-      "transfersOutEvent": 315,
+      "transfersInEvent": 85,
+      "transfersOutEvent": 363,
       "eventPoints": 2
     },
     {
@@ -6190,7 +6190,7 @@
       "news": "Ankle injury - Expected back 2 Jan",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 2,
-      "transfersOutEvent": 190,
+      "transfersOutEvent": 205,
       "eventPoints": 0
     },
     {
@@ -6212,8 +6212,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 3978,
-      "transfersOutEvent": 267,
+      "transfersInEvent": 4360,
+      "transfersOutEvent": 318,
       "eventPoints": 13
     },
     {
@@ -6235,7 +6235,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 14,
+      "transfersInEvent": 24,
       "transfersOutEvent": 0,
       "eventPoints": 0
     },
@@ -6259,7 +6259,7 @@
       "news": "Achilles injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 9,
-      "transfersOutEvent": 64,
+      "transfersOutEvent": 73,
       "eventPoints": 0
     },
     {
@@ -6281,8 +6281,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 35,
-      "transfersOutEvent": 95,
+      "transfersInEvent": 38,
+      "transfersOutEvent": 103,
       "eventPoints": 1
     },
     {
@@ -6304,8 +6304,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 4141,
-      "transfersOutEvent": 9000,
+      "transfersInEvent": 4731,
+      "transfersOutEvent": 10059,
       "eventPoints": 1
     },
     {
@@ -6327,8 +6327,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 173,
-      "transfersOutEvent": 98,
+      "transfersInEvent": 181,
+      "transfersOutEvent": 103,
       "eventPoints": 0
     },
     {
@@ -6350,8 +6350,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 20,
-      "transfersOutEvent": 33,
+      "transfersInEvent": 23,
+      "transfersOutEvent": 38,
       "eventPoints": 0
     },
     {
@@ -6373,8 +6373,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 8418,
-      "transfersOutEvent": 12082,
+      "transfersInEvent": 9472,
+      "transfersOutEvent": 13401,
       "eventPoints": 3
     },
     {
@@ -6396,8 +6396,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 4465,
-      "transfersOutEvent": 2732,
+      "transfersInEvent": 5228,
+      "transfersOutEvent": 3061,
       "eventPoints": 3
     },
     {
@@ -6419,8 +6419,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 170,
-      "transfersOutEvent": 494,
+      "transfersInEvent": 187,
+      "transfersOutEvent": 554,
       "eventPoints": 0
     },
     {
@@ -6442,8 +6442,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 253,
-      "transfersOutEvent": 441,
+      "transfersInEvent": 285,
+      "transfersOutEvent": 488,
       "eventPoints": 1
     },
     {
@@ -6465,8 +6465,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1440,
-      "transfersOutEvent": 4238,
+      "transfersInEvent": 1707,
+      "transfersOutEvent": 4764,
       "eventPoints": 1
     },
     {
@@ -6489,7 +6489,7 @@
       "news": "Has joined Torino permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 4,
+      "transfersOutEvent": 5,
       "eventPoints": 0
     },
     {
@@ -6512,7 +6512,7 @@
       "news": "Has joined Malaga on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 40,
+      "transfersOutEvent": 45,
       "eventPoints": 0
     },
     {
@@ -6528,14 +6528,14 @@
       "price": 6.7,
       "priceChangeSeason": 0.2,
       "priceChangeEvent": 0,
-      "ownership": 6.8,
+      "ownership": 6.7,
       "form": 3.8,
       "totalPoints": 73,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 6550,
-      "transfersOutEvent": 22129,
+      "transfersInEvent": 7437,
+      "transfersOutEvent": 25098,
       "eventPoints": 2
     },
     {
@@ -6557,8 +6557,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 249,
-      "transfersOutEvent": 563,
+      "transfersInEvent": 279,
+      "transfersOutEvent": 620,
       "eventPoints": 1
     },
     {
@@ -6581,7 +6581,7 @@
       "news": "Suspended until 29 Dec",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 253,
-      "transfersOutEvent": 1168,
+      "transfersOutEvent": 1308,
       "eventPoints": 7
     },
     {
@@ -6603,8 +6603,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 221,
-      "transfersOutEvent": 588,
+      "transfersInEvent": 255,
+      "transfersOutEvent": 653,
       "eventPoints": 2
     },
     {
@@ -6626,8 +6626,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 58,
-      "transfersOutEvent": 70,
+      "transfersInEvent": 68,
+      "transfersOutEvent": 78,
       "eventPoints": 0
     },
     {
@@ -6649,8 +6649,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 159,
-      "transfersOutEvent": 350,
+      "transfersInEvent": 195,
+      "transfersOutEvent": 384,
       "eventPoints": 6
     },
     {
@@ -6672,8 +6672,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 100,
-      "transfersOutEvent": 81,
+      "transfersInEvent": 116,
+      "transfersOutEvent": 88,
       "eventPoints": 1
     },
     {
@@ -6695,8 +6695,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 61,
-      "transfersOutEvent": 38,
+      "transfersInEvent": 66,
+      "transfersOutEvent": 44,
       "eventPoints": 1
     },
     {
@@ -6718,8 +6718,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 38,
-      "transfersOutEvent": 175,
+      "transfersInEvent": 41,
+      "transfersOutEvent": 190,
       "eventPoints": 1
     },
     {
@@ -6742,7 +6742,7 @@
       "news": "Has joined Fiorentina permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 184,
+      "transfersOutEvent": 200,
       "eventPoints": 0
     },
     {
@@ -6764,8 +6764,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 33745,
-      "transfersOutEvent": 36989,
+      "transfersInEvent": 38062,
+      "transfersOutEvent": 41814,
       "eventPoints": 2
     },
     {
@@ -6787,8 +6787,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 85,
-      "transfersOutEvent": 1397,
+      "transfersInEvent": 95,
+      "transfersOutEvent": 1548,
       "eventPoints": 0
     },
     {
@@ -6810,8 +6810,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 65,
-      "transfersOutEvent": 119,
+      "transfersInEvent": 72,
+      "transfersOutEvent": 128,
       "eventPoints": 0
     },
     {
@@ -6833,8 +6833,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1218,
-      "transfersOutEvent": 246,
+      "transfersInEvent": 1320,
+      "transfersOutEvent": 268,
       "eventPoints": 0
     },
     {
@@ -6856,8 +6856,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1813,
-      "transfersOutEvent": 3000,
+      "transfersInEvent": 2007,
+      "transfersOutEvent": 3435,
       "eventPoints": 7
     },
     {
@@ -6879,8 +6879,8 @@
       "status": "i",
       "news": "Achilles injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 42,
-      "transfersOutEvent": 1083,
+      "transfersInEvent": 46,
+      "transfersOutEvent": 1217,
       "eventPoints": 0
     },
     {
@@ -6903,7 +6903,7 @@
       "news": "Has joined York City on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 86,
+      "transfersOutEvent": 92,
       "eventPoints": 0
     },
     {
@@ -6925,8 +6925,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 188,
-      "transfersOutEvent": 157,
+      "transfersInEvent": 203,
+      "transfersOutEvent": 176,
       "eventPoints": 0
     },
     {
@@ -6948,8 +6948,8 @@
       "status": "s",
       "news": "Suspended until 30 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 42,
-      "transfersOutEvent": 6948,
+      "transfersInEvent": 46,
+      "transfersOutEvent": 7642,
       "eventPoints": -3
     },
     {
@@ -6971,8 +6971,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 16,
-      "transfersOutEvent": 32,
+      "transfersInEvent": 20,
+      "transfersOutEvent": 34,
       "eventPoints": 0
     },
     {
@@ -6994,8 +6994,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 208,
-      "transfersOutEvent": 189,
+      "transfersInEvent": 231,
+      "transfersOutEvent": 214,
       "eventPoints": 1
     },
     {
@@ -7017,8 +7017,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 803,
-      "transfersOutEvent": 1216,
+      "transfersInEvent": 911,
+      "transfersOutEvent": 1379,
       "eventPoints": 3
     },
     {
@@ -7040,8 +7040,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 161,
-      "transfersOutEvent": 1835,
+      "transfersInEvent": 190,
+      "transfersOutEvent": 2059,
       "eventPoints": 2
     },
     {
@@ -7063,8 +7063,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 493,
-      "transfersOutEvent": 2884,
+      "transfersInEvent": 573,
+      "transfersOutEvent": 3284,
       "eventPoints": 3
     },
     {
@@ -7086,8 +7086,8 @@
       "status": "d",
       "news": "Hip injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 14,
-      "transfersOutEvent": 106,
+      "transfersInEvent": 15,
+      "transfersOutEvent": 119,
       "eventPoints": 0
     },
     {
@@ -7109,8 +7109,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 47,
-      "transfersOutEvent": 49,
+      "transfersInEvent": 53,
+      "transfersOutEvent": 54,
       "eventPoints": 1
     },
     {
@@ -7133,7 +7133,7 @@
       "news": "Groin injury - Expected back 16 Jan",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 10,
-      "transfersOutEvent": 840,
+      "transfersOutEvent": 904,
       "eventPoints": 0
     },
     {
@@ -7155,8 +7155,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 199,
-      "transfersOutEvent": 424,
+      "transfersInEvent": 216,
+      "transfersOutEvent": 481,
       "eventPoints": 2
     },
     {
@@ -7178,8 +7178,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 23,
-      "transfersOutEvent": 6,
+      "transfersInEvent": 26,
+      "transfersOutEvent": 9,
       "eventPoints": 1
     },
     {
@@ -7201,8 +7201,8 @@
       "status": "i",
       "news": "Ankle injury - Expected back 16 Jan",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 28,
-      "transfersOutEvent": 6904,
+      "transfersInEvent": 29,
+      "transfersOutEvent": 7645,
       "eventPoints": 0
     },
     {
@@ -7225,7 +7225,7 @@
       "news": "Thigh injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 6,
-      "transfersOutEvent": 322,
+      "transfersOutEvent": 353,
       "eventPoints": 0
     },
     {
@@ -7247,8 +7247,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1755,
-      "transfersOutEvent": 1524,
+      "transfersInEvent": 1951,
+      "transfersOutEvent": 1700,
       "eventPoints": 0
     },
     {
@@ -7270,8 +7270,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 3584,
-      "transfersOutEvent": 6530,
+      "transfersInEvent": 3831,
+      "transfersOutEvent": 7306,
       "eventPoints": 2
     },
     {
@@ -7293,8 +7293,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 6900,
-      "transfersOutEvent": 5809,
+      "transfersInEvent": 7753,
+      "transfersOutEvent": 6521,
       "eventPoints": 0
     },
     {
@@ -7316,8 +7316,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 345,
-      "transfersOutEvent": 2883,
+      "transfersInEvent": 378,
+      "transfersOutEvent": 3179,
       "eventPoints": 1
     },
     {
@@ -7339,8 +7339,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 37,
-      "transfersOutEvent": 105,
+      "transfersInEvent": 39,
+      "transfersOutEvent": 117,
       "eventPoints": 0
     },
     {
@@ -7362,8 +7362,8 @@
       "status": "s",
       "news": "Suspended until 30 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 35,
-      "transfersOutEvent": 519,
+      "transfersInEvent": 36,
+      "transfersOutEvent": 580,
       "eventPoints": 1
     },
     {
@@ -7386,7 +7386,7 @@
       "news": "has joined  Real Salt Lake on loan for the rest of the seaon.",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 36,
+      "transfersOutEvent": 37,
       "eventPoints": 0
     },
     {
@@ -7408,8 +7408,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 46,
-      "transfersOutEvent": 440,
+      "transfersInEvent": 54,
+      "transfersOutEvent": 490,
       "eventPoints": 1
     },
     {
@@ -7477,8 +7477,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 205,
-      "transfersOutEvent": 1017,
+      "transfersInEvent": 244,
+      "transfersOutEvent": 1128,
       "eventPoints": 2
     },
     {
@@ -7500,8 +7500,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 68,
-      "transfersOutEvent": 31,
+      "transfersInEvent": 76,
+      "transfersOutEvent": 34,
       "eventPoints": 0
     },
     {
@@ -7523,7 +7523,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 82,
+      "transfersInEvent": 86,
       "transfersOutEvent": 22,
       "eventPoints": 0
     },
@@ -7547,7 +7547,7 @@
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 2,
-      "transfersOutEvent": 78,
+      "transfersOutEvent": 83,
       "eventPoints": 0
     },
     {
@@ -7569,8 +7569,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 200,
-      "transfersOutEvent": 890,
+      "transfersInEvent": 213,
+      "transfersOutEvent": 1009,
       "eventPoints": 0
     },
     {
@@ -7592,8 +7592,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 70,
-      "transfersOutEvent": 68,
+      "transfersInEvent": 76,
+      "transfersOutEvent": 73,
       "eventPoints": 0
     },
     {
@@ -7639,7 +7639,7 @@
       "news": "Has joined Colchester United on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 19,
+      "transfersOutEvent": 20,
       "eventPoints": 0
     },
     {
@@ -7661,8 +7661,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 4067,
-      "transfersOutEvent": 7854,
+      "transfersInEvent": 4552,
+      "transfersOutEvent": 8852,
       "eventPoints": 0
     },
     {
@@ -7684,8 +7684,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 135,
-      "transfersOutEvent": 143,
+      "transfersInEvent": 147,
+      "transfersOutEvent": 166,
       "eventPoints": 0
     },
     {
@@ -7707,8 +7707,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 15992,
-      "transfersOutEvent": 13719,
+      "transfersInEvent": 17913,
+      "transfersOutEvent": 15464,
       "eventPoints": 1
     },
     {
@@ -7730,8 +7730,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 667,
-      "transfersOutEvent": 603,
+      "transfersInEvent": 743,
+      "transfersOutEvent": 698,
       "eventPoints": 1
     },
     {
@@ -7776,8 +7776,8 @@
       "status": "i",
       "news": "Calf injury - Expected back 26 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 62,
-      "transfersOutEvent": 8205,
+      "transfersInEvent": 68,
+      "transfersOutEvent": 8991,
       "eventPoints": 0
     },
     {
@@ -7822,8 +7822,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 98,
-      "transfersOutEvent": 99,
+      "transfersInEvent": 119,
+      "transfersOutEvent": 110,
       "eventPoints": 0
     },
     {
@@ -7845,8 +7845,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 84,
-      "transfersOutEvent": 100,
+      "transfersInEvent": 96,
+      "transfersOutEvent": 111,
       "eventPoints": 1
     },
     {
@@ -7862,14 +7862,14 @@
       "price": 5,
       "priceChangeSeason": 0,
       "priceChangeEvent": -0.1,
-      "ownership": 6.8,
+      "ownership": 6.7,
       "form": 3.7,
       "totalPoints": 70,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 4742,
-      "transfersOutEvent": 33810,
+      "transfersInEvent": 5081,
+      "transfersOutEvent": 38946,
       "eventPoints": 2
     },
     {
@@ -7914,8 +7914,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 69,
-      "transfersOutEvent": 343,
+      "transfersInEvent": 75,
+      "transfersOutEvent": 393,
       "eventPoints": 0
     },
     {
@@ -7937,8 +7937,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1919,
-      "transfersOutEvent": 863,
+      "transfersInEvent": 2102,
+      "transfersOutEvent": 987,
       "eventPoints": 2
     },
     {
@@ -7960,8 +7960,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 5370,
-      "transfersOutEvent": 8580,
+      "transfersInEvent": 5974,
+      "transfersOutEvent": 9793,
       "eventPoints": 2
     },
     {
@@ -8006,8 +8006,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 21,
-      "transfersOutEvent": 26,
+      "transfersInEvent": 23,
+      "transfersOutEvent": 27,
       "eventPoints": 0
     },
     {
@@ -8052,8 +8052,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 102,
-      "transfersOutEvent": 127,
+      "transfersInEvent": 110,
+      "transfersOutEvent": 134,
       "eventPoints": 0
     },
     {
@@ -8075,8 +8075,8 @@
       "status": "i",
       "news": "Thigh injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 977,
-      "transfersOutEvent": 37424,
+      "transfersInEvent": 1058,
+      "transfersOutEvent": 40621,
       "eventPoints": 0
     },
     {
@@ -8099,7 +8099,7 @@
       "news": "Has joined Omonoia FC permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 9,
+      "transfersOutEvent": 10,
       "eventPoints": 0
     },
     {
@@ -8122,7 +8122,7 @@
       "news": "Thigh injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
       "transfersInEvent": 14,
-      "transfersOutEvent": 12,
+      "transfersOutEvent": 14,
       "eventPoints": 0
     },
     {
@@ -8145,7 +8145,7 @@
       "news": "Has joined Konyaspor permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 104,
+      "transfersOutEvent": 113,
       "eventPoints": 0
     },
     {
@@ -8190,8 +8190,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 12,
-      "transfersOutEvent": 18,
+      "transfersInEvent": 13,
+      "transfersOutEvent": 21,
       "eventPoints": 1
     },
     {
@@ -8213,8 +8213,8 @@
       "status": "i",
       "news": "Ankle injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 849,
-      "transfersOutEvent": 1250,
+      "transfersInEvent": 936,
+      "transfersOutEvent": 1360,
       "eventPoints": 0
     },
     {
@@ -8259,8 +8259,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 26898,
-      "transfersOutEvent": 10388,
+      "transfersInEvent": 29743,
+      "transfersOutEvent": 11832,
       "eventPoints": 0
     },
     {
@@ -8282,8 +8282,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 30,
-      "transfersOutEvent": 50,
+      "transfersInEvent": 32,
+      "transfersOutEvent": 58,
       "eventPoints": 0
     },
     {
@@ -8306,7 +8306,7 @@
       "news": "Calf injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 4,
-      "transfersOutEvent": 117,
+      "transfersOutEvent": 126,
       "eventPoints": 0
     },
     {
@@ -8328,8 +8328,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 179,
-      "transfersOutEvent": 334,
+      "transfersInEvent": 197,
+      "transfersOutEvent": 388,
       "eventPoints": 1
     },
     {
@@ -8351,8 +8351,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 6661,
-      "transfersOutEvent": 3390,
+      "transfersInEvent": 7462,
+      "transfersOutEvent": 3826,
       "eventPoints": 3
     },
     {
@@ -8374,8 +8374,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 100,
-      "transfersOutEvent": 76,
+      "transfersInEvent": 107,
+      "transfersOutEvent": 87,
       "eventPoints": 2
     },
     {
@@ -8398,7 +8398,7 @@
       "news": "",
       "chanceOfPlayingNextRound": 100,
       "transfersInEvent": 21,
-      "transfersOutEvent": 41,
+      "transfersOutEvent": 47,
       "eventPoints": 1
     },
     {
@@ -8420,8 +8420,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1030,
-      "transfersOutEvent": 160,
+      "transfersInEvent": 1157,
+      "transfersOutEvent": 187,
       "eventPoints": 7
     },
     {
@@ -8443,8 +8443,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 216,
-      "transfersOutEvent": 179,
+      "transfersInEvent": 231,
+      "transfersOutEvent": 194,
       "eventPoints": 0
     },
     {
@@ -8466,8 +8466,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 403,
-      "transfersOutEvent": 557,
+      "transfersInEvent": 429,
+      "transfersOutEvent": 601,
       "eventPoints": 0
     },
     {
@@ -8483,14 +8483,14 @@
       "price": 5.5,
       "priceChangeSeason": 0,
       "priceChangeEvent": 0,
-      "ownership": 0.1,
+      "ownership": 0,
       "form": 2.7,
       "totalPoints": 29,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 181,
-      "transfersOutEvent": 245,
+      "transfersInEvent": 194,
+      "transfersOutEvent": 290,
       "eventPoints": 0
     },
     {
@@ -8512,8 +8512,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 10,
-      "transfersOutEvent": 19,
+      "transfersInEvent": 11,
+      "transfersOutEvent": 23,
       "eventPoints": 0
     },
     {
@@ -8535,8 +8535,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 4049,
-      "transfersOutEvent": 10265,
+      "transfersInEvent": 4571,
+      "transfersOutEvent": 11605,
       "eventPoints": 2
     },
     {
@@ -8559,7 +8559,7 @@
       "news": "",
       "chanceOfPlayingNextRound": 100,
       "transfersInEvent": 33,
-      "transfersOutEvent": 71,
+      "transfersOutEvent": 75,
       "eventPoints": 0
     },
     {
@@ -8581,8 +8581,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 400,
-      "transfersOutEvent": 463,
+      "transfersInEvent": 469,
+      "transfersOutEvent": 520,
       "eventPoints": 0
     },
     {
@@ -8604,8 +8604,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 257,
-      "transfersOutEvent": 2730,
+      "transfersInEvent": 294,
+      "transfersOutEvent": 3076,
       "eventPoints": 0
     },
     {
@@ -8627,8 +8627,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 76,
-      "transfersOutEvent": 337,
+      "transfersInEvent": 96,
+      "transfersOutEvent": 382,
       "eventPoints": 0
     },
     {
@@ -8650,8 +8650,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 828,
-      "transfersOutEvent": 780,
+      "transfersInEvent": 931,
+      "transfersOutEvent": 846,
       "eventPoints": 0
     },
     {
@@ -8673,8 +8673,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 527,
-      "transfersOutEvent": 2749,
+      "transfersInEvent": 612,
+      "transfersOutEvent": 3122,
       "eventPoints": 2
     },
     {
@@ -8696,8 +8696,8 @@
       "status": "d",
       "news": "Illness - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 527,
-      "transfersOutEvent": 13283,
+      "transfersInEvent": 544,
+      "transfersOutEvent": 15134,
       "eventPoints": 1
     },
     {
@@ -8719,8 +8719,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 2393,
-      "transfersOutEvent": 1468,
+      "transfersInEvent": 2612,
+      "transfersOutEvent": 1619,
       "eventPoints": 1
     },
     {
@@ -8743,7 +8743,7 @@
       "news": "Has joined Stoke City on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 44,
+      "transfersOutEvent": 50,
       "eventPoints": 0
     },
     {
@@ -8765,8 +8765,8 @@
       "status": "i",
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 13,
-      "transfersOutEvent": 757,
+      "transfersInEvent": 15,
+      "transfersOutEvent": 825,
       "eventPoints": 0
     },
     {
@@ -8788,8 +8788,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 34,
-      "transfersOutEvent": 68,
+      "transfersInEvent": 38,
+      "transfersOutEvent": 77,
       "eventPoints": 1
     },
     {
@@ -8811,7 +8811,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 9,
+      "transfersInEvent": 10,
       "transfersOutEvent": 4,
       "eventPoints": 2
     },
@@ -8857,8 +8857,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 56,
-      "transfersOutEvent": 61,
+      "transfersInEvent": 64,
+      "transfersOutEvent": 72,
       "eventPoints": 0
     },
     {
@@ -8880,8 +8880,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 42,
-      "transfersOutEvent": 141,
+      "transfersInEvent": 46,
+      "transfersOutEvent": 156,
       "eventPoints": 1
     },
     {
@@ -8926,8 +8926,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 38,
-      "transfersOutEvent": 110,
+      "transfersInEvent": 41,
+      "transfersOutEvent": 117,
       "eventPoints": 2
     },
     {
@@ -8949,8 +8949,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 485,
-      "transfersOutEvent": 4258,
+      "transfersInEvent": 554,
+      "transfersOutEvent": 4761,
       "eventPoints": 0
     },
     {
@@ -8973,7 +8973,7 @@
       "news": "Has joined Stoke City permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 30,
+      "transfersOutEvent": 32,
       "eventPoints": 0
     },
     {
@@ -8996,7 +8996,7 @@
       "news": "Illness - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
       "transfersInEvent": 4,
-      "transfersOutEvent": 34,
+      "transfersOutEvent": 39,
       "eventPoints": 0
     },
     {
@@ -9041,8 +9041,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 309,
-      "transfersOutEvent": 824,
+      "transfersInEvent": 358,
+      "transfersOutEvent": 928,
       "eventPoints": 1
     },
     {
@@ -9064,8 +9064,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1629,
-      "transfersOutEvent": 3397,
+      "transfersInEvent": 1804,
+      "transfersOutEvent": 3782,
       "eventPoints": 0
     },
     {
@@ -9110,8 +9110,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 2551,
-      "transfersOutEvent": 1425,
+      "transfersInEvent": 2801,
+      "transfersOutEvent": 1571,
       "eventPoints": 0
     },
     {
@@ -9133,7 +9133,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 16,
+      "transfersInEvent": 19,
       "transfersOutEvent": 17,
       "eventPoints": 1
     },
@@ -9157,7 +9157,7 @@
       "news": "Has joined Valencia on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 13,
+      "transfersOutEvent": 17,
       "eventPoints": 0
     },
     {
@@ -9179,8 +9179,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 34,
-      "transfersOutEvent": 171,
+      "transfersInEvent": 36,
+      "transfersOutEvent": 189,
       "eventPoints": 2
     },
     {
@@ -9202,8 +9202,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 263,
-      "transfersOutEvent": 308,
+      "transfersInEvent": 288,
+      "transfersOutEvent": 346,
       "eventPoints": 0
     },
     {
@@ -9225,8 +9225,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 129,
-      "transfersOutEvent": 159,
+      "transfersInEvent": 158,
+      "transfersOutEvent": 187,
       "eventPoints": 4
     },
     {
@@ -9248,8 +9248,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 788,
-      "transfersOutEvent": 4263,
+      "transfersInEvent": 917,
+      "transfersOutEvent": 4811,
       "eventPoints": 2
     },
     {
@@ -9271,8 +9271,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 251,
-      "transfersOutEvent": 1219,
+      "transfersInEvent": 277,
+      "transfersOutEvent": 1378,
       "eventPoints": 0
     },
     {
@@ -9318,7 +9318,7 @@
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 8,
-      "transfersOutEvent": 203,
+      "transfersOutEvent": 220,
       "eventPoints": 0
     },
     {
@@ -9340,8 +9340,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 133,
-      "transfersOutEvent": 160,
+      "transfersInEvent": 157,
+      "transfersOutEvent": 185,
       "eventPoints": 2
     },
     {
@@ -9363,8 +9363,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 745,
-      "transfersOutEvent": 959,
+      "transfersInEvent": 847,
+      "transfersOutEvent": 1086,
       "eventPoints": 6
     },
     {
@@ -9387,7 +9387,7 @@
       "news": "Has joined Torino on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 121,
+      "transfersOutEvent": 128,
       "eventPoints": 0
     },
     {
@@ -9409,8 +9409,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 195,
-      "transfersOutEvent": 781,
+      "transfersInEvent": 216,
+      "transfersOutEvent": 855,
       "eventPoints": 0
     },
     {
@@ -9432,8 +9432,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 131,
-      "transfersOutEvent": 338,
+      "transfersInEvent": 143,
+      "transfersOutEvent": 362,
       "eventPoints": 0
     },
     {
@@ -9455,8 +9455,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 22125,
-      "transfersOutEvent": 6399,
+      "transfersInEvent": 24548,
+      "transfersOutEvent": 7388,
       "eventPoints": 7
     },
     {
@@ -9478,8 +9478,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2093,
-      "transfersOutEvent": 303,
+      "transfersInEvent": 2397,
+      "transfersOutEvent": 356,
       "eventPoints": 6
     },
     {
@@ -9501,8 +9501,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 6740,
-      "transfersOutEvent": 2977,
+      "transfersInEvent": 7591,
+      "transfersOutEvent": 3357,
       "eventPoints": 6
     },
     {
@@ -9547,8 +9547,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 75897,
-      "transfersOutEvent": 6420,
+      "transfersInEvent": 85234,
+      "transfersOutEvent": 7376,
       "eventPoints": 6
     },
     {
@@ -9570,8 +9570,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 236,
-      "transfersOutEvent": 1587,
+      "transfersInEvent": 256,
+      "transfersOutEvent": 1754,
       "eventPoints": 1
     },
     {
@@ -9593,8 +9593,8 @@
       "status": "i",
       "news": "Thigh injury - Expected back 1 Jan",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 47,
-      "transfersOutEvent": 11314,
+      "transfersInEvent": 52,
+      "transfersOutEvent": 12496,
       "eventPoints": 0
     },
     {
@@ -9617,7 +9617,7 @@
       "news": "Foot injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 6,
-      "transfersOutEvent": 559,
+      "transfersOutEvent": 601,
       "eventPoints": 0
     },
     {
@@ -9639,8 +9639,8 @@
       "status": "s",
       "news": "Suspended until 29 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 198,
-      "transfersOutEvent": 5858,
+      "transfersInEvent": 204,
+      "transfersOutEvent": 6511,
       "eventPoints": 2
     },
     {
@@ -9662,8 +9662,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1446,
-      "transfersOutEvent": 1866,
+      "transfersInEvent": 1596,
+      "transfersOutEvent": 2125,
       "eventPoints": 2
     },
     {
@@ -9731,8 +9731,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 406,
-      "transfersOutEvent": 63,
+      "transfersInEvent": 433,
+      "transfersOutEvent": 71,
       "eventPoints": 11
     },
     {
@@ -9754,8 +9754,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 7,
-      "transfersOutEvent": 14,
+      "transfersInEvent": 8,
+      "transfersOutEvent": 16,
       "eventPoints": 0
     },
     {
@@ -9777,8 +9777,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 525,
-      "transfersOutEvent": 642,
+      "transfersInEvent": 603,
+      "transfersOutEvent": 751,
       "eventPoints": 3
     },
     {
@@ -9794,14 +9794,14 @@
       "price": 6.5,
       "priceChangeSeason": 0.5,
       "priceChangeEvent": 0.1,
-      "ownership": 28.3,
+      "ownership": 28.4,
       "form": 7,
       "totalPoints": 83,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 255314,
-      "transfersOutEvent": 15291,
+      "transfersInEvent": 277122,
+      "transfersOutEvent": 17894,
       "eventPoints": 11
     },
     {
@@ -9823,8 +9823,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 463,
-      "transfersOutEvent": 541,
+      "transfersInEvent": 509,
+      "transfersOutEvent": 616,
       "eventPoints": 1
     },
     {
@@ -9847,7 +9847,7 @@
       "news": "Has joined West Ham United on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 25,
+      "transfersOutEvent": 27,
       "eventPoints": 0
     },
     {
@@ -9869,8 +9869,8 @@
       "status": "i",
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 70,
-      "transfersOutEvent": 82,
+      "transfersInEvent": 74,
+      "transfersOutEvent": 94,
       "eventPoints": 0
     },
     {
@@ -9892,8 +9892,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 32730,
-      "transfersOutEvent": 7024,
+      "transfersInEvent": 35697,
+      "transfersOutEvent": 8117,
       "eventPoints": 6
     },
     {
@@ -9915,8 +9915,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 5355,
-      "transfersOutEvent": 1157,
+      "transfersInEvent": 5987,
+      "transfersOutEvent": 1367,
       "eventPoints": 5
     },
     {
@@ -9938,8 +9938,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 40,
-      "transfersOutEvent": 93,
+      "transfersInEvent": 44,
+      "transfersOutEvent": 97,
       "eventPoints": 0
     },
     {
@@ -9961,8 +9961,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 105,
-      "transfersOutEvent": 166,
+      "transfersInEvent": 116,
+      "transfersOutEvent": 184,
       "eventPoints": 0
     },
     {
@@ -9984,8 +9984,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 137,
-      "transfersOutEvent": 142,
+      "transfersInEvent": 158,
+      "transfersOutEvent": 164,
       "eventPoints": 0
     },
     {
@@ -10007,8 +10007,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 97,
-      "transfersOutEvent": 651,
+      "transfersInEvent": 108,
+      "transfersOutEvent": 715,
       "eventPoints": 0
     },
     {
@@ -10030,8 +10030,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 60,
-      "transfersOutEvent": 37,
+      "transfersInEvent": 67,
+      "transfersOutEvent": 44,
       "eventPoints": 1
     },
     {
@@ -10053,8 +10053,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 24,
-      "transfersOutEvent": 28,
+      "transfersInEvent": 25,
+      "transfersOutEvent": 31,
       "eventPoints": 1
     },
     {
@@ -10076,8 +10076,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 7003,
-      "transfersOutEvent": 4355,
+      "transfersInEvent": 7720,
+      "transfersOutEvent": 4843,
       "eventPoints": 3
     },
     {
@@ -10099,8 +10099,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 73,
-      "transfersOutEvent": 89,
+      "transfersInEvent": 79,
+      "transfersOutEvent": 95,
       "eventPoints": 0
     },
     {
@@ -10122,8 +10122,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 162,
-      "transfersOutEvent": 698,
+      "transfersInEvent": 176,
+      "transfersOutEvent": 768,
       "eventPoints": 0
     },
     {
@@ -10146,7 +10146,7 @@
       "news": "Has joined TSV Hartberg on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 12,
+      "transfersOutEvent": 13,
       "eventPoints": 0
     },
     {
@@ -10168,8 +10168,8 @@
       "status": "i",
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 33,
-      "transfersOutEvent": 31,
+      "transfersInEvent": 37,
+      "transfersOutEvent": 33,
       "eventPoints": 0
     },
     {
@@ -10191,8 +10191,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 45,
-      "transfersOutEvent": 107,
+      "transfersInEvent": 55,
+      "transfersOutEvent": 122,
       "eventPoints": 0
     },
     {
@@ -10214,8 +10214,8 @@
       "status": "d",
       "news": "Knee injury - 25% chance of playing",
       "chanceOfPlayingNextRound": 25,
-      "transfersInEvent": 284,
-      "transfersOutEvent": 53050,
+      "transfersInEvent": 304,
+      "transfersOutEvent": 57865,
       "eventPoints": 0
     },
     {
@@ -10237,8 +10237,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 686,
-      "transfersOutEvent": 509,
+      "transfersInEvent": 755,
+      "transfersOutEvent": 562,
       "eventPoints": 1
     },
     {
@@ -10260,8 +10260,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1297,
-      "transfersOutEvent": 1710,
+      "transfersInEvent": 1474,
+      "transfersOutEvent": 1904,
       "eventPoints": 1
     },
     {
@@ -10283,8 +10283,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 261,
-      "transfersOutEvent": 108,
+      "transfersInEvent": 293,
+      "transfersOutEvent": 114,
       "eventPoints": 1
     },
     {
@@ -10329,8 +10329,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 66,
-      "transfersOutEvent": 102,
+      "transfersInEvent": 70,
+      "transfersOutEvent": 111,
       "eventPoints": 0
     },
     {
@@ -10352,8 +10352,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 32114,
-      "transfersOutEvent": 5985,
+      "transfersInEvent": 36514,
+      "transfersOutEvent": 6775,
       "eventPoints": 3
     },
     {
@@ -10375,8 +10375,8 @@
       "status": "i",
       "news": "Knee injury - Expected back 30 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 31,
-      "transfersOutEvent": 27,
+      "transfersInEvent": 35,
+      "transfersOutEvent": 29,
       "eventPoints": 0
     },
     {
@@ -10398,8 +10398,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 57,
-      "transfersOutEvent": 64,
+      "transfersInEvent": 65,
+      "transfersOutEvent": 73,
       "eventPoints": 0
     },
     {
@@ -10422,7 +10422,7 @@
       "news": "Has joined St Mirren on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 45,
+      "transfersOutEvent": 51,
       "eventPoints": 0
     },
     {
@@ -10444,8 +10444,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 59752,
-      "transfersOutEvent": 25316,
+      "transfersInEvent": 66365,
+      "transfersOutEvent": 29247,
       "eventPoints": 6
     },
     {
@@ -10467,8 +10467,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 49498,
-      "transfersOutEvent": 1965,
+      "transfersInEvent": 54543,
+      "transfersOutEvent": 2174,
       "eventPoints": 15
     },
     {
@@ -10490,8 +10490,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 5892,
-      "transfersOutEvent": 45686,
+      "transfersInEvent": 6465,
+      "transfersOutEvent": 50889,
       "eventPoints": 2
     },
     {
@@ -10513,8 +10513,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1060,
-      "transfersOutEvent": 4407,
+      "transfersInEvent": 1164,
+      "transfersOutEvent": 4850,
       "eventPoints": 1
     },
     {
@@ -10536,8 +10536,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 26,
-      "transfersOutEvent": 36,
+      "transfersInEvent": 27,
+      "transfersOutEvent": 38,
       "eventPoints": 0
     },
     {
@@ -10559,8 +10559,8 @@
       "status": "i",
       "news": "Foot injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 10,
-      "transfersOutEvent": 545,
+      "transfersInEvent": 11,
+      "transfersOutEvent": 577,
       "eventPoints": 0
     },
     {
@@ -10582,8 +10582,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1251,
-      "transfersOutEvent": 1246,
+      "transfersInEvent": 1376,
+      "transfersOutEvent": 1385,
       "eventPoints": 4
     },
     {
@@ -10628,8 +10628,8 @@
       "status": "i",
       "news": "Muscular injury - Expected back 30 Jan",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 8,
-      "transfersOutEvent": 79,
+      "transfersInEvent": 9,
+      "transfersOutEvent": 82,
       "eventPoints": 0
     },
     {
@@ -10651,8 +10651,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1466,
-      "transfersOutEvent": 285,
+      "transfersInEvent": 1584,
+      "transfersOutEvent": 318,
       "eventPoints": 4
     },
     {
@@ -10697,8 +10697,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1279,
-      "transfersOutEvent": 1464,
+      "transfersInEvent": 1360,
+      "transfersOutEvent": 1621,
       "eventPoints": 1
     },
     {
@@ -10720,8 +10720,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 128,
-      "transfersOutEvent": 184,
+      "transfersInEvent": 139,
+      "transfersOutEvent": 197,
       "eventPoints": 1
     },
     {
@@ -10737,14 +10737,14 @@
       "price": 9.2,
       "priceChangeSeason": 0.2,
       "priceChangeEvent": -0.1,
-      "ownership": 23.6,
+      "ownership": 23.4,
       "form": 2.5,
       "totalPoints": 76,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 8667,
-      "transfersOutEvent": 149415,
+      "transfersInEvent": 9638,
+      "transfersOutEvent": 165120,
       "eventPoints": 2
     },
     {
@@ -10766,8 +10766,8 @@
       "status": "i",
       "news": "Achilles injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 98,
-      "transfersOutEvent": 107,
+      "transfersInEvent": 104,
+      "transfersOutEvent": 113,
       "eventPoints": 0
     },
     {
@@ -10789,8 +10789,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 21,
-      "transfersOutEvent": 77,
+      "transfersInEvent": 24,
+      "transfersOutEvent": 86,
       "eventPoints": 0
     },
     {
@@ -10812,8 +10812,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 236,
-      "transfersOutEvent": 314,
+      "transfersInEvent": 250,
+      "transfersOutEvent": 350,
       "eventPoints": 0
     },
     {
@@ -10858,8 +10858,8 @@
       "status": "s",
       "news": "Suspended until 30 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 2332,
-      "transfersOutEvent": 49781,
+      "transfersInEvent": 2366,
+      "transfersOutEvent": 54780,
       "eventPoints": 1
     },
     {
@@ -10881,8 +10881,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 3096,
-      "transfersOutEvent": 6523,
+      "transfersInEvent": 3399,
+      "transfersOutEvent": 7216,
       "eventPoints": 5
     },
     {
@@ -10904,8 +10904,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 42,
-      "transfersOutEvent": 9,
+      "transfersInEvent": 43,
+      "transfersOutEvent": 10,
       "eventPoints": 0
     },
     {
@@ -10927,8 +10927,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 147,
-      "transfersOutEvent": 27,
+      "transfersInEvent": 153,
+      "transfersOutEvent": 31,
       "eventPoints": 0
     },
     {
@@ -10950,8 +10950,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 9450,
-      "transfersOutEvent": 7177,
+      "transfersInEvent": 10196,
+      "transfersOutEvent": 8157,
       "eventPoints": 6
     },
     {
@@ -10973,8 +10973,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 2858,
-      "transfersOutEvent": 9787,
+      "transfersInEvent": 3137,
+      "transfersOutEvent": 11099,
       "eventPoints": 3
     },
     {
@@ -10996,8 +10996,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1568,
-      "transfersOutEvent": 9636,
+      "transfersInEvent": 1667,
+      "transfersOutEvent": 10836,
       "eventPoints": 3
     },
     {
@@ -11020,7 +11020,7 @@
       "news": "",
       "chanceOfPlayingNextRound": null,
       "transfersInEvent": 11,
-      "transfersOutEvent": 19,
+      "transfersOutEvent": 22,
       "eventPoints": 0
     },
     {
@@ -11042,8 +11042,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2440,
-      "transfersOutEvent": 9369,
+      "transfersInEvent": 2600,
+      "transfersOutEvent": 10265,
       "eventPoints": 1
     },
     {
@@ -11065,8 +11065,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2914,
-      "transfersOutEvent": 15494,
+      "transfersInEvent": 3177,
+      "transfersOutEvent": 17308,
       "eventPoints": 2
     },
     {
@@ -11088,8 +11088,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 214,
-      "transfersOutEvent": 1220,
+      "transfersInEvent": 233,
+      "transfersOutEvent": 1335,
       "eventPoints": 1
     },
     {
@@ -11111,8 +11111,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 692,
-      "transfersOutEvent": 1427,
+      "transfersInEvent": 770,
+      "transfersOutEvent": 1590,
       "eventPoints": 5
     },
     {
@@ -11134,8 +11134,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 16754,
-      "transfersOutEvent": 12201,
+      "transfersInEvent": 18599,
+      "transfersOutEvent": 13989,
       "eventPoints": 5
     },
     {
@@ -11157,8 +11157,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 102,
-      "transfersOutEvent": 228,
+      "transfersInEvent": 112,
+      "transfersOutEvent": 248,
       "eventPoints": 0
     },
     {
@@ -11180,8 +11180,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 761,
-      "transfersOutEvent": 1036,
+      "transfersInEvent": 852,
+      "transfersOutEvent": 1157,
       "eventPoints": 2
     },
     {
@@ -11226,8 +11226,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 160,
-      "transfersOutEvent": 166,
+      "transfersInEvent": 169,
+      "transfersOutEvent": 182,
       "eventPoints": 0
     },
     {
@@ -11249,8 +11249,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 16,
-      "transfersOutEvent": 23,
+      "transfersInEvent": 18,
+      "transfersOutEvent": 25,
       "eventPoints": 0
     },
     {
@@ -11266,14 +11266,14 @@
       "price": 8.1,
       "priceChangeSeason": -0.4,
       "priceChangeEvent": 0,
-      "ownership": 5.3,
+      "ownership": 5.2,
       "form": 1.2,
       "totalPoints": 43,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1038,
-      "transfersOutEvent": 8724,
+      "transfersInEvent": 1142,
+      "transfersOutEvent": 9608,
       "eventPoints": 1
     },
     {
@@ -11295,8 +11295,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 129,
-      "transfersOutEvent": 2179,
+      "transfersInEvent": 140,
+      "transfersOutEvent": 2364,
       "eventPoints": 1
     },
     {
@@ -11312,14 +11312,14 @@
       "price": 7.4,
       "priceChangeSeason": -0.1,
       "priceChangeEvent": -0.1,
-      "ownership": 18.3,
+      "ownership": 18.2,
       "form": 1,
       "totalPoints": 60,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 3040,
-      "transfersOutEvent": 46874,
+      "transfersInEvent": 3341,
+      "transfersOutEvent": 51826,
       "eventPoints": 3
     },
     {
@@ -11341,8 +11341,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2202,
-      "transfersOutEvent": 13757,
+      "transfersInEvent": 2439,
+      "transfersOutEvent": 15532,
       "eventPoints": 3
     },
     {
@@ -11411,7 +11411,7 @@
       "news": "Unspecified injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 5,
-      "transfersOutEvent": 97,
+      "transfersOutEvent": 101,
       "eventPoints": 0
     },
     {
@@ -11480,7 +11480,7 @@
       "news": "has joined West Ham on loan for the rest of the seaon.",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 27,
+      "transfersOutEvent": 28,
       "eventPoints": 0
     },
     {
@@ -11525,8 +11525,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 39027,
-      "transfersOutEvent": 6062,
+      "transfersInEvent": 42809,
+      "transfersOutEvent": 7321,
       "eventPoints": 13
     },
     {
@@ -11548,8 +11548,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 4157,
-      "transfersOutEvent": 4144,
+      "transfersInEvent": 4567,
+      "transfersOutEvent": 4739,
       "eventPoints": 5
     },
     {
@@ -11571,8 +11571,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 19,
-      "transfersOutEvent": 25,
+      "transfersInEvent": 21,
+      "transfersOutEvent": 28,
       "eventPoints": 0
     },
     {
@@ -11594,8 +11594,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 804,
-      "transfersOutEvent": 1398,
+      "transfersInEvent": 893,
+      "transfersOutEvent": 1579,
       "eventPoints": 1
     },
     {
@@ -11617,8 +11617,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 100,
-      "transfersOutEvent": 183,
+      "transfersInEvent": 109,
+      "transfersOutEvent": 199,
       "eventPoints": 0
     },
     {
@@ -11640,8 +11640,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 156,
-      "transfersOutEvent": 270,
+      "transfersInEvent": 172,
+      "transfersOutEvent": 298,
       "eventPoints": 0
     },
     {
@@ -11663,8 +11663,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 21,
-      "transfersOutEvent": 41,
+      "transfersInEvent": 23,
+      "transfersOutEvent": 47,
       "eventPoints": 0
     },
     {
@@ -11686,8 +11686,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 44,
-      "transfersOutEvent": 77,
+      "transfersInEvent": 46,
+      "transfersOutEvent": 80,
       "eventPoints": 0
     },
     {
@@ -11709,8 +11709,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 262,
-      "transfersOutEvent": 1583,
+      "transfersInEvent": 289,
+      "transfersOutEvent": 1764,
       "eventPoints": 1
     },
     {
@@ -11732,8 +11732,8 @@
       "status": "i",
       "news": "Hamstring injury - Expected back 1 Feb",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 20,
-      "transfersOutEvent": 224,
+      "transfersInEvent": 21,
+      "transfersOutEvent": 237,
       "eventPoints": 0
     },
     {
@@ -11755,8 +11755,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 381,
-      "transfersOutEvent": 576,
+      "transfersInEvent": 414,
+      "transfersOutEvent": 651,
       "eventPoints": 1
     },
     {
@@ -11779,7 +11779,7 @@
       "news": "",
       "chanceOfPlayingNextRound": 100,
       "transfersInEvent": 20,
-      "transfersOutEvent": 29,
+      "transfersOutEvent": 36,
       "eventPoints": 0
     },
     {
@@ -11801,8 +11801,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1109,
-      "transfersOutEvent": 6528,
+      "transfersInEvent": 1297,
+      "transfersOutEvent": 7234,
       "eventPoints": 2
     },
     {
@@ -11847,8 +11847,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 133,
-      "transfersOutEvent": 81,
+      "transfersInEvent": 146,
+      "transfersOutEvent": 95,
       "eventPoints": 0
     },
     {
@@ -11870,8 +11870,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 141,
-      "transfersOutEvent": 347,
+      "transfersInEvent": 160,
+      "transfersOutEvent": 397,
       "eventPoints": 1
     },
     {
@@ -11893,8 +11893,8 @@
       "status": "d",
       "news": "Unspecified injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 37,
-      "transfersOutEvent": 362,
+      "transfersInEvent": 39,
+      "transfersOutEvent": 393,
       "eventPoints": 0
     },
     {
@@ -11916,8 +11916,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 674,
-      "transfersOutEvent": 1107,
+      "transfersInEvent": 775,
+      "transfersOutEvent": 1233,
       "eventPoints": 3
     },
     {
@@ -11939,8 +11939,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1278,
-      "transfersOutEvent": 2598,
+      "transfersInEvent": 1535,
+      "transfersOutEvent": 2830,
       "eventPoints": 4
     },
     {
@@ -11963,7 +11963,7 @@
       "news": "Unspecified injury - 50% chance of playing",
       "chanceOfPlayingNextRound": 50,
       "transfersInEvent": 19,
-      "transfersOutEvent": 855,
+      "transfersOutEvent": 914,
       "eventPoints": 0
     },
     {
@@ -11985,8 +11985,8 @@
       "status": "i",
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 16,
-      "transfersOutEvent": 528,
+      "transfersInEvent": 18,
+      "transfersOutEvent": 576,
       "eventPoints": 0
     },
     {
@@ -12008,8 +12008,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 125,
-      "transfersOutEvent": 221,
+      "transfersInEvent": 130,
+      "transfersOutEvent": 248,
       "eventPoints": 0
     },
     {
@@ -12031,8 +12031,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 139,
-      "transfersOutEvent": 251,
+      "transfersInEvent": 156,
+      "transfersOutEvent": 279,
       "eventPoints": 0
     },
     {
@@ -12054,8 +12054,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1023,
-      "transfersOutEvent": 1789,
+      "transfersInEvent": 1166,
+      "transfersOutEvent": 2020,
       "eventPoints": 1
     },
     {
@@ -12077,8 +12077,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 99,
-      "transfersOutEvent": 189,
+      "transfersInEvent": 112,
+      "transfersOutEvent": 207,
       "eventPoints": 0
     },
     {
@@ -12117,14 +12117,14 @@
       "price": 11.7,
       "priceChangeSeason": -0.3,
       "priceChangeEvent": 0,
-      "ownership": 20,
+      "ownership": 20.1,
       "form": 6.8,
       "totalPoints": 86,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 32764,
-      "transfersOutEvent": 17874,
+      "transfersInEvent": 40245,
+      "transfersOutEvent": 18650,
       "eventPoints": 15
     },
     {
@@ -12146,8 +12146,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 3647,
-      "transfersOutEvent": 27923,
+      "transfersInEvent": 4159,
+      "transfersOutEvent": 31449,
       "eventPoints": 2
     },
     {
@@ -12163,14 +12163,14 @@
       "price": 7.7,
       "priceChangeSeason": -0.3,
       "priceChangeEvent": -0.1,
-      "ownership": 5.4,
+      "ownership": 5.3,
       "form": 3,
       "totalPoints": 63,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1841,
-      "transfersOutEvent": 23388,
+      "transfersInEvent": 2236,
+      "transfersOutEvent": 25463,
       "eventPoints": 1
     },
     {
@@ -12192,8 +12192,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 3825,
-      "transfersOutEvent": 523,
+      "transfersInEvent": 4496,
+      "transfersOutEvent": 593,
       "eventPoints": 4
     },
     {
@@ -12215,8 +12215,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 175,
-      "transfersOutEvent": 252,
+      "transfersInEvent": 196,
+      "transfersOutEvent": 299,
       "eventPoints": 0
     },
     {
@@ -12238,8 +12238,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 101,
-      "transfersOutEvent": 439,
+      "transfersInEvent": 108,
+      "transfersOutEvent": 490,
       "eventPoints": 0
     },
     {
@@ -12261,8 +12261,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 428,
-      "transfersOutEvent": 1009,
+      "transfersInEvent": 466,
+      "transfersOutEvent": 1137,
       "eventPoints": 2
     },
     {
@@ -12308,7 +12308,7 @@
       "news": "",
       "chanceOfPlayingNextRound": null,
       "transfersInEvent": 9,
-      "transfersOutEvent": 12,
+      "transfersOutEvent": 14,
       "eventPoints": 0
     },
     {
@@ -12330,8 +12330,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 206,
-      "transfersOutEvent": 190,
+      "transfersInEvent": 221,
+      "transfersOutEvent": 217,
       "eventPoints": 1
     },
     {
@@ -12376,8 +12376,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 57,
-      "transfersOutEvent": 141,
+      "transfersInEvent": 63,
+      "transfersOutEvent": 156,
       "eventPoints": 0
     },
     {
@@ -12399,8 +12399,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 95,
-      "transfersOutEvent": 367,
+      "transfersInEvent": 101,
+      "transfersOutEvent": 402,
       "eventPoints": 0
     },
     {
@@ -12422,8 +12422,8 @@
       "status": "i",
       "news": "Shin injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 48,
-      "transfersOutEvent": 454,
+      "transfersInEvent": 50,
+      "transfersOutEvent": 483,
       "eventPoints": 0
     },
     {
@@ -12445,8 +12445,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 426,
-      "transfersOutEvent": 800,
+      "transfersInEvent": 470,
+      "transfersOutEvent": 889,
       "eventPoints": 1
     },
     {
@@ -12469,7 +12469,7 @@
       "news": "Has joined Willem II on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 466,
+      "transfersOutEvent": 494,
       "eventPoints": 0
     },
     {
@@ -12491,8 +12491,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 47,
-      "transfersOutEvent": 9,
+      "transfersInEvent": 50,
+      "transfersOutEvent": 11,
       "eventPoints": 0
     },
     {
@@ -12514,7 +12514,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 12,
+      "transfersInEvent": 15,
       "transfersOutEvent": 2,
       "eventPoints": 0
     },
@@ -12537,8 +12537,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 101,
-      "transfersOutEvent": 355,
+      "transfersInEvent": 114,
+      "transfersOutEvent": 385,
       "eventPoints": 1
     },
     {
@@ -12560,8 +12560,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 142,
-      "transfersOutEvent": 661,
+      "transfersInEvent": 156,
+      "transfersOutEvent": 736,
       "eventPoints": 0
     },
     {
@@ -12584,7 +12584,7 @@
       "news": "",
       "chanceOfPlayingNextRound": null,
       "transfersInEvent": 14,
-      "transfersOutEvent": 22,
+      "transfersOutEvent": 24,
       "eventPoints": 0
     },
     {
@@ -12607,7 +12607,7 @@
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 30,
-      "transfersOutEvent": 32,
+      "transfersOutEvent": 34,
       "eventPoints": 0
     },
     {
@@ -12629,8 +12629,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 3279,
-      "transfersOutEvent": 6168,
+      "transfersInEvent": 3497,
+      "transfersOutEvent": 6923,
       "eventPoints": 2
     },
     {
@@ -12652,8 +12652,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 137,
-      "transfersOutEvent": 308,
+      "transfersInEvent": 158,
+      "transfersOutEvent": 344,
       "eventPoints": 0
     },
     {
@@ -12675,8 +12675,8 @@
       "status": "d",
       "news": "Back injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 29,
-      "transfersOutEvent": 1934,
+      "transfersInEvent": 30,
+      "transfersOutEvent": 2118,
       "eventPoints": 1
     },
     {
@@ -12698,8 +12698,8 @@
       "status": "d",
       "news": "Ankle injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 320,
-      "transfersOutEvent": 3149,
+      "transfersInEvent": 339,
+      "transfersOutEvent": 3479,
       "eventPoints": 3
     },
     {
@@ -12721,8 +12721,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 34793,
-      "transfersOutEvent": 13897,
+      "transfersInEvent": 39492,
+      "transfersOutEvent": 15929,
       "eventPoints": 7
     },
     {
@@ -12745,7 +12745,7 @@
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 8,
-      "transfersOutEvent": 210,
+      "transfersOutEvent": 228,
       "eventPoints": 0
     },
     {
@@ -12768,7 +12768,7 @@
       "news": "Has joined FC Kaiserslautern on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 30,
+      "transfersOutEvent": 34,
       "eventPoints": 0
     },
     {
@@ -12784,14 +12784,14 @@
       "price": 6.5,
       "priceChangeSeason": 0.5,
       "priceChangeEvent": 0,
-      "ownership": 24.3,
+      "ownership": 24.4,
       "form": 9.4,
       "totalPoints": 98,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 170114,
-      "transfersOutEvent": 21254,
+      "transfersInEvent": 185946,
+      "transfersOutEvent": 24324,
       "eventPoints": 18
     },
     {
@@ -12813,8 +12813,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 469,
-      "transfersOutEvent": 2473,
+      "transfersInEvent": 506,
+      "transfersOutEvent": 2742,
       "eventPoints": 1
     },
     {
@@ -12830,14 +12830,14 @@
       "price": 4.8,
       "priceChangeSeason": -0.2,
       "priceChangeEvent": 0,
-      "ownership": 0.1,
+      "ownership": 0.2,
       "form": 3.4,
       "totalPoints": 24,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 366,
-      "transfersOutEvent": 155,
+      "transfersInEvent": 395,
+      "transfersOutEvent": 178,
       "eventPoints": 6
     },
     {
@@ -12859,8 +12859,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 529,
-      "transfersOutEvent": 590,
+      "transfersInEvent": 577,
+      "transfersOutEvent": 696,
       "eventPoints": 5
     },
     {
@@ -12882,8 +12882,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 328,
-      "transfersOutEvent": 79,
+      "transfersInEvent": 359,
+      "transfersOutEvent": 89,
       "eventPoints": 5
     },
     {
@@ -12905,8 +12905,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 93,
-      "transfersOutEvent": 116,
+      "transfersInEvent": 102,
+      "transfersOutEvent": 132,
       "eventPoints": 4
     },
     {
@@ -12928,8 +12928,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 132,
-      "transfersOutEvent": 1260,
+      "transfersInEvent": 145,
+      "transfersOutEvent": 1384,
       "eventPoints": 1
     },
     {
@@ -12951,8 +12951,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 34,
-      "transfersOutEvent": 113,
+      "transfersInEvent": 37,
+      "transfersOutEvent": 120,
       "eventPoints": 0
     },
     {
@@ -12974,8 +12974,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 38,
-      "transfersOutEvent": 118,
+      "transfersInEvent": 43,
+      "transfersOutEvent": 132,
       "eventPoints": 0
     },
     {
@@ -12998,7 +12998,7 @@
       "news": "Has joined Juventus on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 94,
+      "transfersOutEvent": 104,
       "eventPoints": 0
     },
     {
@@ -13020,8 +13020,8 @@
       "status": "s",
       "news": "Suspended until 30 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 105,
-      "transfersOutEvent": 17933,
+      "transfersInEvent": 107,
+      "transfersOutEvent": 19307,
       "eventPoints": 0
     },
     {
@@ -13043,8 +13043,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 599,
-      "transfersOutEvent": 2531,
+      "transfersInEvent": 654,
+      "transfersOutEvent": 2796,
       "eventPoints": 0
     },
     {
@@ -13067,7 +13067,7 @@
       "news": "Has joined Wolves on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 272,
+      "transfersOutEvent": 291,
       "eventPoints": 0
     },
     {
@@ -13089,8 +13089,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 55,
-      "transfersOutEvent": 73,
+      "transfersInEvent": 63,
+      "transfersOutEvent": 82,
       "eventPoints": 1
     },
     {
@@ -13112,8 +13112,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1229,
-      "transfersOutEvent": 3057,
+      "transfersInEvent": 1338,
+      "transfersOutEvent": 3449,
       "eventPoints": 2
     },
     {
@@ -13136,7 +13136,7 @@
       "news": "Hamstring injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
       "transfersInEvent": 51,
-      "transfersOutEvent": 2648,
+      "transfersOutEvent": 2922,
       "eventPoints": 0
     },
     {
@@ -13159,7 +13159,7 @@
       "news": "has joined Arouca on loan for the rest of the seaon.",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 98,
+      "transfersOutEvent": 108,
       "eventPoints": 0
     },
     {
@@ -13181,8 +13181,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 13091,
-      "transfersOutEvent": 1257,
+      "transfersInEvent": 14194,
+      "transfersOutEvent": 1452,
       "eventPoints": 7
     },
     {
@@ -13204,8 +13204,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 309,
-      "transfersOutEvent": 339,
+      "transfersInEvent": 327,
+      "transfersOutEvent": 369,
       "eventPoints": 0
     },
     {
@@ -13227,8 +13227,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 29,
-      "transfersOutEvent": 27,
+      "transfersInEvent": 33,
+      "transfersOutEvent": 36,
       "eventPoints": 0
     },
     {
@@ -13250,8 +13250,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 338,
-      "transfersOutEvent": 477,
+      "transfersInEvent": 381,
+      "transfersOutEvent": 527,
       "eventPoints": 0
     },
     {
@@ -13273,8 +13273,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 34,
-      "transfersOutEvent": 21,
+      "transfersInEvent": 37,
+      "transfersOutEvent": 24,
       "eventPoints": 0
     },
     {
@@ -13296,8 +13296,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 26,
-      "transfersOutEvent": 19,
+      "transfersInEvent": 27,
+      "transfersOutEvent": 25,
       "eventPoints": 0
     },
     {
@@ -13319,8 +13319,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 382,
-      "transfersOutEvent": 86,
+      "transfersInEvent": 412,
+      "transfersOutEvent": 101,
       "eventPoints": 0
     },
     {
@@ -13342,8 +13342,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 20082,
-      "transfersOutEvent": 2742,
+      "transfersInEvent": 23501,
+      "transfersOutEvent": 3111,
       "eventPoints": 9
     },
     {
@@ -13365,8 +13365,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 994,
-      "transfersOutEvent": 3625,
+      "transfersInEvent": 1116,
+      "transfersOutEvent": 4085,
       "eventPoints": 4
     },
     {
@@ -13388,8 +13388,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 545,
-      "transfersOutEvent": 1174,
+      "transfersInEvent": 599,
+      "transfersOutEvent": 1335,
       "eventPoints": 2
     },
     {
@@ -13411,8 +13411,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 12,
-      "transfersOutEvent": 37,
+      "transfersInEvent": 14,
+      "transfersOutEvent": 41,
       "eventPoints": 0
     },
     {
@@ -13434,8 +13434,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 877,
-      "transfersOutEvent": 7676,
+      "transfersInEvent": 973,
+      "transfersOutEvent": 8626,
       "eventPoints": 1
     },
     {
@@ -13480,8 +13480,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 505,
-      "transfersOutEvent": 360,
+      "transfersInEvent": 543,
+      "transfersOutEvent": 403,
       "eventPoints": 5
     },
     {
@@ -13503,8 +13503,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 769,
-      "transfersOutEvent": 6020,
+      "transfersInEvent": 910,
+      "transfersOutEvent": 6322,
       "eventPoints": 0
     },
     {
@@ -13526,8 +13526,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 413,
-      "transfersOutEvent": 1489,
+      "transfersInEvent": 455,
+      "transfersOutEvent": 1676,
       "eventPoints": 0
     },
     {
@@ -13549,8 +13549,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 418,
-      "transfersOutEvent": 413,
+      "transfersInEvent": 475,
+      "transfersOutEvent": 481,
       "eventPoints": 2
     },
     {
@@ -13573,7 +13573,7 @@
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 14,
-      "transfersOutEvent": 7,
+      "transfersOutEvent": 9,
       "eventPoints": 0
     },
     {
@@ -13595,8 +13595,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 97,
-      "transfersOutEvent": 242,
+      "transfersInEvent": 109,
+      "transfersOutEvent": 267,
       "eventPoints": 0
     },
     {
@@ -13619,7 +13619,7 @@
       "news": "Has joined Southampton on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 72,
+      "transfersOutEvent": 83,
       "eventPoints": 0
     },
     {
@@ -13641,7 +13641,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 34,
+      "transfersInEvent": 35,
       "transfersOutEvent": 8,
       "eventPoints": 2
     },
@@ -13665,7 +13665,7 @@
       "news": "Has joined Charlton Athletic on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 61,
+      "transfersOutEvent": 66,
       "eventPoints": 0
     },
     {
@@ -13681,14 +13681,14 @@
       "price": 8,
       "priceChangeSeason": 0,
       "priceChangeEvent": 0,
-      "ownership": 15.4,
+      "ownership": 15.3,
       "form": 5.6,
       "totalPoints": 69,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 8455,
-      "transfersOutEvent": 58226,
+      "transfersInEvent": 9582,
+      "transfersOutEvent": 66409,
       "eventPoints": 2
     },
     {
@@ -13710,8 +13710,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 80,
-      "transfersOutEvent": 121,
+      "transfersInEvent": 89,
+      "transfersOutEvent": 132,
       "eventPoints": 0
     },
     {
@@ -13733,8 +13733,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2694,
-      "transfersOutEvent": 519,
+      "transfersInEvent": 3061,
+      "transfersOutEvent": 591,
       "eventPoints": 7
     },
     {
@@ -13803,7 +13803,7 @@
       "news": "Hamstring injury - Expected back 2 Jan",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 13,
-      "transfersOutEvent": 169,
+      "transfersOutEvent": 191,
       "eventPoints": 0
     },
     {
@@ -13826,7 +13826,7 @@
       "news": "Muscular injury - Expected back 30 Dec",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 2,
-      "transfersOutEvent": 37,
+      "transfersOutEvent": 39,
       "eventPoints": 0
     },
     {
@@ -13848,8 +13848,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 389,
-      "transfersOutEvent": 236,
+      "transfersInEvent": 447,
+      "transfersOutEvent": 265,
       "eventPoints": 9
     },
     {
@@ -13871,8 +13871,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1404,
-      "transfersOutEvent": 1902,
+      "transfersInEvent": 1534,
+      "transfersOutEvent": 2091,
       "eventPoints": 1
     },
     {
@@ -13895,7 +13895,7 @@
       "news": "Hamstring injury - Expected back 5 Jan",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 25,
-      "transfersOutEvent": 1558,
+      "transfersOutEvent": 1675,
       "eventPoints": 0
     },
     {
@@ -13917,8 +13917,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1215,
-      "transfersOutEvent": 1022,
+      "transfersInEvent": 1373,
+      "transfersOutEvent": 1146,
       "eventPoints": 1
     },
     {
@@ -13940,8 +13940,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 34,
-      "transfersOutEvent": 43,
+      "transfersInEvent": 36,
+      "transfersOutEvent": 46,
       "eventPoints": 0
     },
     {
@@ -13963,8 +13963,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 509,
-      "transfersOutEvent": 391,
+      "transfersInEvent": 587,
+      "transfersOutEvent": 447,
       "eventPoints": 4
     },
     {
@@ -13986,8 +13986,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 337,
-      "transfersOutEvent": 374,
+      "transfersInEvent": 365,
+      "transfersOutEvent": 413,
       "eventPoints": 3
     },
     {
@@ -14009,8 +14009,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 41,
-      "transfersOutEvent": 49,
+      "transfersInEvent": 43,
+      "transfersOutEvent": 55,
       "eventPoints": 0
     },
     {
@@ -14032,7 +14032,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 46,
+      "transfersInEvent": 49,
       "transfersOutEvent": 19,
       "eventPoints": 0
     },
@@ -14049,14 +14049,14 @@
       "price": 5.2,
       "priceChangeSeason": 0.2,
       "priceChangeEvent": 0,
-      "ownership": 20.3,
+      "ownership": 20.2,
       "form": 2.4,
       "totalPoints": 75,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 8069,
-      "transfersOutEvent": 42946,
+      "transfersInEvent": 9065,
+      "transfersOutEvent": 48619,
       "eventPoints": 3
     },
     {
@@ -14079,7 +14079,7 @@
       "news": "Calf injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 3,
-      "transfersOutEvent": 97,
+      "transfersOutEvent": 104,
       "eventPoints": 0
     },
     {
@@ -14101,8 +14101,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 486,
-      "transfersOutEvent": 4521,
+      "transfersInEvent": 541,
+      "transfersOutEvent": 4952,
       "eventPoints": 1
     },
     {
@@ -14125,7 +14125,7 @@
       "news": "Hamstring injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 26,
-      "transfersOutEvent": 225,
+      "transfersOutEvent": 239,
       "eventPoints": 0
     },
     {
@@ -14147,8 +14147,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 679,
-      "transfersOutEvent": 2734,
+      "transfersInEvent": 759,
+      "transfersOutEvent": 3126,
       "eventPoints": 2
     },
     {
@@ -14171,7 +14171,7 @@
       "news": "Has joined Juventus on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 71,
+      "transfersOutEvent": 78,
       "eventPoints": 0
     },
     {
@@ -14193,8 +14193,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 219,
-      "transfersOutEvent": 739,
+      "transfersInEvent": 245,
+      "transfersOutEvent": 812,
       "eventPoints": 0
     },
     {
@@ -14216,8 +14216,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 7655,
-      "transfersOutEvent": 15243,
+      "transfersInEvent": 8659,
+      "transfersOutEvent": 17474,
       "eventPoints": 2
     },
     {
@@ -14239,8 +14239,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 10277,
-      "transfersOutEvent": 12903,
+      "transfersInEvent": 11701,
+      "transfersOutEvent": 14483,
       "eventPoints": 0
     },
     {
@@ -14262,8 +14262,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 394,
-      "transfersOutEvent": 2665,
+      "transfersInEvent": 425,
+      "transfersOutEvent": 2949,
       "eventPoints": 0
     },
     {
@@ -14285,8 +14285,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2781,
-      "transfersOutEvent": 5968,
+      "transfersInEvent": 3087,
+      "transfersOutEvent": 6734,
       "eventPoints": 1
     },
     {
@@ -14309,7 +14309,7 @@
       "news": "Has joined Atletico Madrid permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 21,
+      "transfersOutEvent": 22,
       "eventPoints": 0
     },
     {
@@ -14331,8 +14331,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 5656,
-      "transfersOutEvent": 4657,
+      "transfersInEvent": 6270,
+      "transfersOutEvent": 5304,
       "eventPoints": 2
     },
     {
@@ -14354,8 +14354,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2920,
-      "transfersOutEvent": 4173,
+      "transfersInEvent": 3243,
+      "transfersOutEvent": 4686,
       "eventPoints": 3
     },
     {
@@ -14378,7 +14378,7 @@
       "news": "Has joined Internazionale permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 52,
+      "transfersOutEvent": 55,
       "eventPoints": 0
     },
     {
@@ -14400,8 +14400,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 137,
-      "transfersOutEvent": 228,
+      "transfersInEvent": 146,
+      "transfersOutEvent": 243,
       "eventPoints": 1
     },
     {
@@ -14446,8 +14446,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 143,
-      "transfersOutEvent": 999,
+      "transfersInEvent": 159,
+      "transfersOutEvent": 1121,
       "eventPoints": 0
     },
     {
@@ -14469,8 +14469,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 41,
-      "transfersOutEvent": 56,
+      "transfersInEvent": 44,
+      "transfersOutEvent": 68,
       "eventPoints": 0
     },
     {
@@ -14492,8 +14492,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 116,
-      "transfersOutEvent": 81,
+      "transfersInEvent": 128,
+      "transfersOutEvent": 93,
       "eventPoints": 0
     },
     {
@@ -14516,7 +14516,7 @@
       "news": "Has joined FC Porto on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 94,
+      "transfersOutEvent": 101,
       "eventPoints": 0
     },
     {
@@ -14538,8 +14538,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 1671,
-      "transfersOutEvent": 7073,
+      "transfersInEvent": 1846,
+      "transfersOutEvent": 7968,
       "eventPoints": 4
     },
     {
@@ -14562,7 +14562,7 @@
       "news": "Knee injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 21,
-      "transfersOutEvent": 20,
+      "transfersOutEvent": 21,
       "eventPoints": 0
     },
     {
@@ -14584,8 +14584,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 210,
-      "transfersOutEvent": 281,
+      "transfersInEvent": 228,
+      "transfersOutEvent": 302,
       "eventPoints": 1
     },
     {
@@ -14607,8 +14607,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 9090,
-      "transfersOutEvent": 2669,
+      "transfersInEvent": 9879,
+      "transfersOutEvent": 2996,
       "eventPoints": 9
     },
     {
@@ -14630,8 +14630,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 21,
-      "transfersOutEvent": 96,
+      "transfersInEvent": 22,
+      "transfersOutEvent": 104,
       "eventPoints": 0
     },
     {
@@ -14677,7 +14677,7 @@
       "news": "Has joined Juventus on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 19,
+      "transfersOutEvent": 23,
       "eventPoints": 0
     },
     {
@@ -14699,8 +14699,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 50,
-      "transfersOutEvent": 203,
+      "transfersInEvent": 55,
+      "transfersOutEvent": 221,
       "eventPoints": 0
     },
     {
@@ -14723,7 +14723,7 @@
       "news": "",
       "chanceOfPlayingNextRound": 100,
       "transfersInEvent": 31,
-      "transfersOutEvent": 66,
+      "transfersOutEvent": 73,
       "eventPoints": 1
     },
     {
@@ -14745,8 +14745,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 51,
-      "transfersOutEvent": 157,
+      "transfersInEvent": 56,
+      "transfersOutEvent": 179,
       "eventPoints": 1
     },
     {
@@ -14768,8 +14768,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 118,
-      "transfersOutEvent": 425,
+      "transfersInEvent": 124,
+      "transfersOutEvent": 466,
       "eventPoints": 0
     },
     {
@@ -14792,7 +14792,7 @@
       "news": "Has joined FC Köln on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 14,
+      "transfersOutEvent": 15,
       "eventPoints": 0
     },
     {
@@ -14814,8 +14814,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 111,
-      "transfersOutEvent": 853,
+      "transfersInEvent": 122,
+      "transfersOutEvent": 929,
       "eventPoints": 0
     },
     {
@@ -14837,8 +14837,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 140,
-      "transfersOutEvent": 932,
+      "transfersInEvent": 157,
+      "transfersOutEvent": 1035,
       "eventPoints": 3
     },
     {
@@ -14860,8 +14860,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1922,
-      "transfersOutEvent": 2813,
+      "transfersInEvent": 2110,
+      "transfersOutEvent": 3146,
       "eventPoints": 2
     },
     {
@@ -14884,7 +14884,7 @@
       "news": "not included in squad.",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 111,
+      "transfersOutEvent": 117,
       "eventPoints": 0
     },
     {
@@ -14907,7 +14907,7 @@
       "news": "Has joined Leyton Orient permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 642,
+      "transfersOutEvent": 695,
       "eventPoints": 0
     },
     {
@@ -14930,7 +14930,7 @@
       "news": "Ankle injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 7,
-      "transfersOutEvent": 21,
+      "transfersOutEvent": 24,
       "eventPoints": 0
     },
     {
@@ -14946,14 +14946,14 @@
       "price": 4.4,
       "priceChangeSeason": -0.1,
       "priceChangeEvent": 0,
-      "ownership": 0.6,
+      "ownership": 0.5,
       "form": 1.4,
       "totalPoints": 22,
       "status": "i",
       "news": "Fatigue - Expected back 26 Dec",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 571,
-      "transfersOutEvent": 5488,
+      "transfersInEvent": 622,
+      "transfersOutEvent": 6067,
       "eventPoints": 0
     },
     {
@@ -14975,8 +14975,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 47,
-      "transfersOutEvent": 58,
+      "transfersInEvent": 51,
+      "transfersOutEvent": 64,
       "eventPoints": 0
     },
     {
@@ -14998,8 +14998,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 665,
-      "transfersOutEvent": 127,
+      "transfersInEvent": 782,
+      "transfersOutEvent": 143,
       "eventPoints": 9
     },
     {
@@ -15021,8 +15021,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1442,
-      "transfersOutEvent": 3015,
+      "transfersInEvent": 1623,
+      "transfersOutEvent": 3443,
       "eventPoints": 1
     },
     {
@@ -15045,7 +15045,7 @@
       "news": "Has joined Wrexham permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 79,
+      "transfersOutEvent": 92,
       "eventPoints": 0
     },
     {
@@ -15067,8 +15067,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 33,
-      "transfersOutEvent": 65,
+      "transfersInEvent": 37,
+      "transfersOutEvent": 67,
       "eventPoints": 0
     },
     {
@@ -15091,7 +15091,7 @@
       "news": "Hamstring injury - Expected back 2 Jan",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 16,
-      "transfersOutEvent": 679,
+      "transfersOutEvent": 745,
       "eventPoints": 0
     },
     {
@@ -15113,8 +15113,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 2736,
-      "transfersOutEvent": 1412,
+      "transfersInEvent": 3073,
+      "transfersOutEvent": 1579,
       "eventPoints": 7
     },
     {
@@ -15130,14 +15130,14 @@
       "price": 4.1,
       "priceChangeSeason": -0.4,
       "priceChangeEvent": 0,
-      "ownership": 2.3,
+      "ownership": 2.4,
       "form": 6,
       "totalPoints": 62,
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 15831,
-      "transfersOutEvent": 1668,
+      "transfersInEvent": 18843,
+      "transfersOutEvent": 1914,
       "eventPoints": 8
     },
     {
@@ -15160,7 +15160,7 @@
       "news": "Illness - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
       "transfersInEvent": 7,
-      "transfersOutEvent": 133,
+      "transfersOutEvent": 147,
       "eventPoints": 0
     },
     {
@@ -15182,8 +15182,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 212,
-      "transfersOutEvent": 242,
+      "transfersInEvent": 226,
+      "transfersOutEvent": 282,
       "eventPoints": 1
     },
     {
@@ -15229,7 +15229,7 @@
       "news": "Has joined KV Mechelen on loan for the rest of the season",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 20,
+      "transfersOutEvent": 23,
       "eventPoints": 0
     },
     {
@@ -15251,8 +15251,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 5253,
-      "transfersOutEvent": 3148,
+      "transfersInEvent": 5878,
+      "transfersOutEvent": 3565,
       "eventPoints": 1
     },
     {
@@ -15275,7 +15275,7 @@
       "news": "Has joined Konyaspor permanently",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 0,
-      "transfersOutEvent": 84,
+      "transfersOutEvent": 90,
       "eventPoints": 0
     },
     {
@@ -15297,8 +15297,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 46,
-      "transfersOutEvent": 100,
+      "transfersInEvent": 47,
+      "transfersOutEvent": 114,
       "eventPoints": 1
     },
     {
@@ -15320,8 +15320,8 @@
       "status": "d",
       "news": "Knee injury - 50% chance of playing",
       "chanceOfPlayingNextRound": 50,
-      "transfersInEvent": 64,
-      "transfersOutEvent": 4107,
+      "transfersInEvent": 69,
+      "transfersOutEvent": 4518,
       "eventPoints": 0
     },
     {
@@ -15343,8 +15343,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 68,
-      "transfersOutEvent": 32,
+      "transfersInEvent": 71,
+      "transfersOutEvent": 33,
       "eventPoints": 2
     },
     {
@@ -15367,7 +15367,7 @@
       "news": "Calf injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
       "transfersInEvent": 6,
-      "transfersOutEvent": 2431,
+      "transfersOutEvent": 2598,
       "eventPoints": 0
     },
     {
@@ -15389,8 +15389,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 344,
-      "transfersOutEvent": 446,
+      "transfersInEvent": 411,
+      "transfersOutEvent": 485,
       "eventPoints": 1
     },
     {
@@ -15458,8 +15458,8 @@
       "status": "d",
       "news": "Unspecified injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 14,
-      "transfersOutEvent": 111,
+      "transfersInEvent": 15,
+      "transfersOutEvent": 119,
       "eventPoints": 0
     },
     {
@@ -15481,8 +15481,8 @@
       "status": "i",
       "news": "Hamstring injury - Expected back 16 Jan",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 3,
-      "transfersOutEvent": 248,
+      "transfersInEvent": 4,
+      "transfersOutEvent": 264,
       "eventPoints": 0
     },
     {
@@ -15504,7 +15504,7 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 15,
+      "transfersInEvent": 16,
       "transfersOutEvent": 4,
       "eventPoints": 1
     },
@@ -15527,8 +15527,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 92,
-      "transfersOutEvent": 124,
+      "transfersInEvent": 114,
+      "transfersOutEvent": 147,
       "eventPoints": 1
     },
     {
@@ -15550,8 +15550,8 @@
       "status": "d",
       "news": "Hamstring injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 1223,
-      "transfersOutEvent": 5213,
+      "transfersInEvent": 1255,
+      "transfersOutEvent": 5752,
       "eventPoints": 0
     },
     {
@@ -15573,8 +15573,8 @@
       "status": "d",
       "news": "Hamstring injury - 75% chance of playing",
       "chanceOfPlayingNextRound": 75,
-      "transfersInEvent": 193,
-      "transfersOutEvent": 1878,
+      "transfersInEvent": 211,
+      "transfersOutEvent": 2113,
       "eventPoints": 0
     },
     {
@@ -15596,8 +15596,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": 100,
-      "transfersInEvent": 10,
-      "transfersOutEvent": 14,
+      "transfersInEvent": 14,
+      "transfersOutEvent": 15,
       "eventPoints": 0
     },
     {
@@ -15619,8 +15619,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1739,
-      "transfersOutEvent": 649,
+      "transfersInEvent": 2003,
+      "transfersOutEvent": 750,
       "eventPoints": 3
     },
     {
@@ -15642,8 +15642,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 37,
-      "transfersOutEvent": 57,
+      "transfersInEvent": 41,
+      "transfersOutEvent": 63,
       "eventPoints": 0
     },
     {
@@ -15665,8 +15665,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 1175,
-      "transfersOutEvent": 1018,
+      "transfersInEvent": 1355,
+      "transfersOutEvent": 1158,
       "eventPoints": 1
     },
     {
@@ -15688,8 +15688,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 29,
-      "transfersOutEvent": 9,
+      "transfersInEvent": 34,
+      "transfersOutEvent": 10,
       "eventPoints": 2
     },
     {
@@ -15711,8 +15711,8 @@
       "status": "i",
       "news": "Ankle injury - Unknown return date",
       "chanceOfPlayingNextRound": 0,
-      "transfersInEvent": 18,
-      "transfersOutEvent": 44,
+      "transfersInEvent": 20,
+      "transfersOutEvent": 48,
       "eventPoints": 0
     },
     {
@@ -15734,8 +15734,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 38,
-      "transfersOutEvent": 14,
+      "transfersInEvent": 45,
+      "transfersOutEvent": 15,
       "eventPoints": 0
     },
     {
@@ -15757,8 +15757,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 80,
-      "transfersOutEvent": 22,
+      "transfersInEvent": 83,
+      "transfersOutEvent": 23,
       "eventPoints": 0
     },
     {
@@ -15780,8 +15780,8 @@
       "status": "a",
       "news": "",
       "chanceOfPlayingNextRound": null,
-      "transfersInEvent": 22,
-      "transfersOutEvent": 5,
+      "transfersInEvent": 28,
+      "transfersOutEvent": 6,
       "eventPoints": 0
     }
   ],
